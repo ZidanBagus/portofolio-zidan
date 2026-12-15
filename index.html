@@ -133,6 +133,39 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 .card small{display:block;font-family:"JetBrains Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
 .card strong{font-size:clamp(1.2rem,2.6vw,1.9rem);letter-spacing:-.02em}.arrow{font-size:2rem;transition:.3s}.card:hover .arrow{transform:translate(4px,-4px) rotate(8deg)}
 footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
+/* Robot pemandu */
+#robotWrap{position:fixed;right:16px;bottom:16px;z-index:120;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
+#robotHint{background:var(--ink);color:var(--bg);font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:.5rem .75rem;border-radius:99px;box-shadow:0 12px 34px rgba(0,0,0,.3);animation:float 4s ease-in-out infinite alternate}
+#robotBtn{width:76px;height:76px;border-radius:50%;border:1px solid var(--line);background:var(--nav);backdrop-filter:blur(14px);cursor:pointer;padding:6px;box-shadow:0 18px 44px rgba(0,0,0,.35);transition:transform .3s var(--ease)}
+#robotBtn:hover{transform:translateY(-4px) rotate(-2deg)}
+#robotBtn svg{width:100%;height:100%;display:block}
+.robot-eye{transform-origin:center;transform-box:fill-box;animation:blink 4.6s infinite}
+@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
+.robot-pupil{transition:transform .18s ease-out}
+#robotMouth{transform-origin:center;transform-box:fill-box;transition:transform .12s}
+#robotBtn.talking #robotMouth{animation:talk .28s ease-in-out infinite alternate}
+@keyframes talk{from{transform:scaleY(.35)}to{transform:scaleY(1.5)}}
+#robotPanel{width:min(370px,calc(100vw - 32px));max-height:min(560px,calc(100svh - 130px));display:none;flex-direction:column;border:1px solid var(--line);border-radius:24px;background:var(--nav);backdrop-filter:blur(20px);box-shadow:0 28px 70px rgba(0,0,0,.42);overflow:hidden}
+#robotPanel.open{display:flex}
+.robot-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
+.robot-head strong{font-size:.95rem;letter-spacing:-.01em}
+.robot-head small{display:block;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
+.robot-tools{display:flex;gap:.4rem}
+.robot-tools button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:.42rem .7rem;font-family:"JetBrains Mono",monospace;font-size:.64rem;cursor:pointer;white-space:nowrap}
+.robot-tools button:hover{background:var(--ink);color:var(--bg)}
+#robotLog{padding:1rem;overflow-y:auto;display:flex;flex-direction:column;gap:.6rem;min-height:120px}
+.msg{max-width:88%;padding:.7rem .9rem;border-radius:16px;line-height:1.55;font-size:.92rem}
+.msg.bot{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
+.msg.user{background:var(--orange);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
+#robotQuick{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .8rem}
+#robotQuick button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:.45rem .75rem;font:600 .78rem Archivo;cursor:pointer;transition:.25s}
+#robotQuick button:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
+#robotForm{display:flex;gap:.5rem;padding:.8rem;border-top:1px solid var(--line)}
+#robotInput{flex:1;min-width:0;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);padding:.7rem 1rem;font:400 .92rem Archivo}
+#robotInput::placeholder{color:var(--mut)}
+#robotForm button{border:0;border-radius:99px;background:var(--ink);color:var(--bg);font:800 .85rem Archivo;padding:.7rem 1.1rem;cursor:pointer}
+#robotForm button:hover{background:var(--orange);color:#fff}
+@media(max-width:560px){#robotBtn{width:64px;height:64px}#robotHint{display:none}}
 @media(pointer:coarse){nav a{font-size:.8rem;padding:.72rem 1rem}nav button{font-size:.8rem;padding:.68rem .95rem}.btn{padding:1.05rem 1.55rem}}
 @media(max-width:1100px){.works,.works[data-filter=bedah]{grid-template-columns:1fr 1fr}.works[data-filter=drawn]{grid-template-columns:minmax(0,420px)}.work:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - .5rem)}.works[data-filter=drawn] .work:last-child{grid-column:auto;width:auto}}
 @media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
@@ -301,6 +334,37 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
   </div>
 </section>
 <footer><span>Zidan Bagus Setiawan · Tegalan, Jawa Tengah</span><a href="#atas">Kembali ke atas ↑</a></footer>
+<div id="robotWrap">
+  <div id="robotHint">Tanya tentang Zidan</div>
+  <div id="robotPanel" role="dialog" aria-label="Robot pemandu portofolio Zidan" aria-hidden="true">
+    <div class="robot-head">
+      <div><strong>Robot Pemandu</strong><small>Profil Zidan · jawaban terkurasi</small></div>
+      <div class="robot-tools">
+        <button type="button" id="robotSound" aria-pressed="true">Suara: Nyala</button>
+        <button type="button" id="robotClose" aria-label="Tutup panel robot">Tutup</button>
+      </div>
+    </div>
+    <div id="robotLog" aria-live="polite"></div>
+    <div id="robotQuick" role="group" aria-label="Pertanyaan siap klik"></div>
+    <form id="robotForm">
+      <input id="robotInput" type="text" autocomplete="off" placeholder="Ketik pertanyaanmu…" aria-label="Ketik pertanyaan tentang Zidan">
+      <button type="submit">Kirim</button>
+    </form>
+  </div>
+  <button type="button" id="robotBtn" aria-label="Buka robot pemandu, tanya tentang Zidan" aria-expanded="false" aria-controls="robotPanel">
+    <svg viewBox="0 0 100 100" aria-hidden="true">
+      <line x1="50" y1="8" x2="50" y2="22" stroke="var(--teal)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="50" cy="8" r="6" fill="var(--orange)"/>
+      <rect x="6" y="44" width="10" height="22" rx="5" fill="var(--teal)"/>
+      <rect x="84" y="44" width="10" height="22" rx="5" fill="var(--teal)"/>
+      <rect x="16" y="20" width="68" height="62" rx="20" fill="var(--bg2)" stroke="var(--line)" stroke-width="2"/>
+      <path d="M24 78 C38 66 46 74 56 64 C66 54 72 60 78 52" fill="none" stroke="var(--teal)" stroke-width="2" opacity=".55"/>
+      <g class="robot-eye"><circle cx="37" cy="46" r="9" fill="#fff"/><circle class="robot-pupil" cx="37" cy="46" r="4.5" fill="#101613"/></g>
+      <g class="robot-eye"><circle cx="63" cy="46" r="9" fill="#fff"/><circle class="robot-pupil" cx="63" cy="46" r="4.5" fill="#101613"/></g>
+      <rect id="robotMouth" x="38" y="64" width="24" height="7" rx="3.5" fill="var(--orange)"/>
+    </svg>
+  </button>
+</div>
 <script>
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const intro=document.getElementById('intro');
@@ -349,6 +413,84 @@ document.querySelectorAll('.work-filter button').forEach(b=>b.onclick=()=>{
   workStatus.textContent=`Menampilkan ${shown} karya`;
   requestAnimationFrame(()=>requestAnimationFrame(()=>workCards.forEach(c=>c.classList.remove('filter-out'))))};
  if(reduced){apply()}else{workCards.forEach(c=>c.classList.add('filter-out'));setTimeout(apply,240)}});
+/* Robot pemandu: jawaban terkurasi, tanpa server dan tanpa API key */
+const robotBtn=document.getElementById('robotBtn'),robotPanel=document.getElementById('robotPanel'),
+robotLog=document.getElementById('robotLog'),robotQuick=document.getElementById('robotQuick'),
+robotForm=document.getElementById('robotForm'),robotInput=document.getElementById('robotInput'),
+robotSound=document.getElementById('robotSound'),robotHint=document.getElementById('robotHint');
+let soundOn=true,robotGreeted=false,talkTimer=null;
+const robotQA=[
+ {q:'Siapa Zidan?',keys:['siapa','profil','tentang zidan','perkenalan','bio'],a:'Halo! Zidan Bagus Setiawan berasal dari Tegalan, Jawa Tengah. Siang hari ia bekerja sebagai Staf Finance & Operasional di PT. Bayungraya Lalan Agency, agensi kapal di Palembang. Di luar itu, ia membuat video edukasi pendek lewat dua channel: BedahDalam 3D dan Drawn Wrong.'},
+ {q:'Channel-nya apa?',keys:['channel','kanal','youtube','facebook','bedahdalam','drawn wrong','drawn'],a:'Ada dua channel. BedahDalam 3D berbahasa Indonesia, membedah bagian dalam benda lewat animasi 3D dan tayang harian, dengan beberapa episode mencapai 5.000+ views di Facebook dan 1.000+ di YouTube. Drawn Wrong berbahasa Inggris, bercerita tentang peta geografi yang tampak salah, dengan penonton terbesar dari Amerika Serikat. Tautannya ada di bagian Kontak halaman ini.'},
+ {q:'Karya terbaiknya?',keys:['karya','terbaik','video terbaik','episode','views','populer','banjir','kabel','rem lift','baarle','gempa'],a:'Karya terkuatnya antara lain Kabel Bawah Laut dengan 6.091 views di Facebook, Banjir 5.736 views, dan Rem Lift 5.604 views. Di YouTube ada Peredam Gempa dan Baarle dari Drawn Wrong. Semuanya bisa diputar langsung di bagian Karya Pilihan halaman ini.'},
+ {q:'Bisa pesan video?',keys:['pesan','order','jasa','buat video','buatkan','proyek','project','kerja sama','kolaborasi','freelance'],a:'Zidan terbuka untuk proyek video pendek 3D explainer. Untuk membicarakannya, hubungi ia lewat tautan channel resmi di bagian Kontak halaman ini. Soal harga dibicarakan langsung sesuai kebutuhan proyeknya.'},
+ {q:'Berapa harganya?',keys:['harga','biaya','tarif','bayar','budget','berapa'],a:'Harga tidak dicantumkan di halaman ini karena tergantung kebutuhan proyek. Silakan hubungi Zidan lewat tautan channel resmi di bagian Kontak untuk membicarakannya langsung.'},
+ {q:'Keahliannya apa?',keys:['keahlian','skill','bisa apa','kemampuan','excel','python','otomasi','3d'],a:'Keahlian Zidan ada tiga: produksi video pendek 3D explainer, administrasi keuangan operasional, dan otomasi data dengan Excel dan Python.'},
+ {q:'Di mana tinggal?',keys:['tinggal','domisili','alamat','dari mana','asal','tegalan','jawa tengah'],a:'Zidan tinggal di Tegalan, Jawa Tengah, Indonesia.'},
+ {q:'Kerjanya apa?',keys:['kerja','pekerjaan','profesi','kantor','finance','operasional','agensi','kapal','palembang'],a:'Pekerjaan utama Zidan adalah Staf Finance & Operasional di PT. Bayungraya Lalan Agency, agensi kapal yang berbasis di Palembang. Membuat video adalah kegiatan kreatifnya di luar pekerjaan.'},
+ {q:'Cara menghubungi?',keys:['kontak','hubungi','menghubungi','email','telepon','whatsapp','dm','chat'],a:'Cara menghubungi Zidan adalah lewat kanal resminya: YouTube dan Facebook BedahDalam 3D, serta YouTube dan Facebook Drawn Wrong. Semua tautannya ada di bagian Kontak di halaman ini.'},
+ {q:'Kamu siapa?',keys:['kamu siapa','robot','ai','nama kamu'],a:'Saya robot pemandu portofolio ini. Saya menjawab pertanyaan tentang Zidan dari data profil yang sudah disiapkan, jadi jawabannya selalu sesuai fakta di halaman ini.'}
+];
+const robotFallback='Maaf, saya belum bisa menjawab itu. Saya hanya tahu seputar profil Zidan: siapa dia, channel dan karya terbaiknya, keahliannya, tempat tinggalnya, pekerjaannya, dan cara menghubunginya. Coba ketuk salah satu tombol pertanyaan, atau lihat tautan channel di bagian Kontak.';
+function robotSay(text,speak=true){
+ const div=document.createElement('div');div.className='msg bot';div.textContent=text;robotLog.appendChild(div);
+ robotLog.scrollTop=robotLog.scrollHeight;
+ robotBtn.classList.add('talking');clearTimeout(talkTimer);
+ const stopTalk=()=>robotBtn.classList.remove('talking');
+ if(speak&&soundOn&&'speechSynthesis' in window){
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(text);u.lang='id-ID';u.rate=1.02;
+  const voice=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('id'));
+  if(voice)u.voice=voice;
+  u.onend=stopTalk;u.onerror=stopTalk;speechSynthesis.speak(u);
+  talkTimer=setTimeout(stopTalk,Math.min(20000,text.length*90));
+ }else{talkTimer=setTimeout(stopTalk,reduced?300:Math.min(6000,600+text.length*28))}
+}
+function robotAsk(text){
+ const div=document.createElement('div');div.className='msg user';div.textContent=text;robotLog.appendChild(div);
+ robotLog.scrollTop=robotLog.scrollHeight;
+ const t=' '+text.toLowerCase().replace(/[^a-z0-9 ]/g,' ')+' ';
+ let best=null,bestScore=0;
+ robotQA.forEach(item=>{let score=0;item.keys.forEach(k=>{if(t.includes(k))score+=k.length});if(score>bestScore){bestScore=score;best=item}});
+ setTimeout(()=>robotSay(best?best.a:robotFallback),reduced?0:350);
+}
+robotQA.slice(0,7).concat(robotQA[8]).forEach(item=>{
+ const b=document.createElement('button');b.type='button';b.textContent=item.q;
+ b.onclick=()=>robotAsk(item.q);robotQuick.appendChild(b);
+});
+function robotToggle(open){
+ robotPanel.classList.toggle('open',open);
+ robotPanel.setAttribute('aria-hidden',String(!open));
+ robotBtn.setAttribute('aria-expanded',String(open));
+ robotHint.style.display=open?'none':'';
+ if(open){
+  if(!robotGreeted){robotGreeted=true;robotSay('Halo! Saya robot pemandu Zidan. Tanya saya tentang profil, channel, karya terbaik, atau cara menghubunginya — ketuk tombol pertanyaan atau ketik sendiri.')}
+  robotInput.focus();
+ }else if('speechSynthesis' in window){speechSynthesis.cancel();robotBtn.classList.remove('talking')}
+}
+robotBtn.onclick=()=>robotToggle(!robotPanel.classList.contains('open'));
+document.getElementById('robotClose').onclick=()=>{robotToggle(false);robotBtn.focus()};
+robotSound.onclick=()=>{
+ soundOn=!soundOn;
+ robotSound.textContent=soundOn?'Suara: Nyala':'Suara: Mati';
+ robotSound.setAttribute('aria-pressed',String(soundOn));
+ if(!soundOn&&'speechSynthesis' in window){speechSynthesis.cancel();robotBtn.classList.remove('talking')}
+};
+robotForm.addEventListener('submit',e=>{
+ e.preventDefault();const v=robotInput.value.trim();if(!v)return;
+ robotInput.value='';robotAsk(v);
+});
+addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&robotPanel.classList.contains('open')){robotToggle(false);robotBtn.focus()}
+});
+if(!reduced){
+ const pupils=document.querySelectorAll('.robot-pupil');
+ addEventListener('pointermove',e=>{
+  const r=robotBtn.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
+  const dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy)||1,m=Math.min(3,d/60);
+  pupils.forEach(p=>p.style.transform=`translate(${dx/d*m}px,${dy/d*m}px)`);
+ },{passive:true});
+}
 </script>
 </body>
 </html>
