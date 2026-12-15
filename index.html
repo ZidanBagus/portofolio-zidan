@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070d1a">
+<meta name="description" content="Portofolio Zidan Bagus Setiawan — Staf Finance & Operasional PT. Bayungraya Lalan Agency, Palembang; kreator video edukasi. Tegalan, Jawa Tengah.">
+<title>Zidan Bagus Setiawan — Finance &amp; Operasional · Kreator Video Edukasi</title>
+<style>
+:root{
+  --bg:#070d1a; --bg2:#0b1428; --panel:#0f1b33;
+  --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.16);
+  --text:#e8eefc; --muted:#9fb0cc;
+  --orange:#ff8a3d; --orange2:#ffb26b; --orange-soft:#ffc49a;
+  --teal:#2dd4bf; --teal-soft:#9ff0e6;
+  --radius:20px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{
+  font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
+  background:var(--bg); color:var(--text); line-height:1.65;
+  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+}
+body::before{
+  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+  background:
+    radial-gradient(900px 520px at 84% -10%,rgba(255,138,61,.16),transparent 62%),
+    radial-gradient(780px 480px at 4% 12%,rgba(45,212,191,.13),transparent 64%),
+    linear-gradient(180deg,#070d1a 0%,#081021 55%,#070d1a 100%);
+}
+::selection{background:var(--orange);color:#1a1208}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+ul{list-style:none}
+.container{max-width:1120px;margin-inline:auto;padding-inline:22px}
+
+/* ===== NAV ===== */
+.nav{
+  position:sticky; top:0; z-index:60;
+  background:rgba(7,13,26,.72);
+  -webkit-backdrop-filter:blur(14px) saturate(140%);
+  backdrop-filter:blur(14px) saturate(140%);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.05rem}
+.brand-mark{
+  width:30px;height:30px;display:grid;place-items:center;border-radius:10px;
+  background:linear-gradient(135deg,var(--orange),var(--orange2));
+  color:#1a1208;font-size:.88rem;font-weight:800;
+}
+.brand .dot{color:var(--orange)}
+.nav-links{display:flex;align-items:center;gap:30px;font-size:.92rem;color:var(--muted)}
+.nav-links a{position:relative;padding:6px 0;transition:color .25s ease}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;border-radius:2px;
+  background:linear-gradient(90deg,var(--orange),var(--teal));transition:width .3s ease;
+}
+.nav-links a:hover{color:var(--text)}
+.nav-links a:hover::after{width:100%}
+.nav-cta{
+  padding:9px 17px;border-radius:999px;font-size:.86rem;font-weight:600;
+  color:#1a1208;background:linear-gradient(135deg,var(--orange),var(--orange2));
+  box-shadow:0 8px 22px -12px rgba(255,138,61,.9);transition:transform .25s ease,filter .25s ease;
+}
+.nav-cta:hover{transform:translateY(-1px);filter:brightness(1.06)}
+
+/* ===== HERO ===== */
+.hero{padding:clamp(56px,8vw,96px) 0 clamp(56px,7vw,86px)}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,60px);align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;
+  font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--orange-soft);background:rgba(255,138,61,.08);border:1px solid rgba(255,138,61,.24);
+}
+.pulse{width:7px;height:7px;border-radius:50%;background:var(--teal);animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{
+  0%,100%{box-shadow:0 0 0 0 rgba(45,212,191,.55)}
+  60%{box-shadow:0 0 0 9px rgba(45,212,191,0)}
+}
+.hero h1{
+  margin:22px 0 18px;font-size:clamp(2.5rem,6.2vw,4.2rem);
+  line-height:1.03;letter-spacing:-.035em;font-weight:800;
+}
+.grad{
+  background:linear-gradient(100deg,#ff9a4d 0%,#ffc07a 45%,#2dd4bf 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);max-width:54ch}
+.lead strong{color:var(--text);font-weight:600}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:9px;
+  padding:13px 24px;border-radius:999px;font-size:.95rem;font-weight:600;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease,filter .25s ease;
+}
+.btn-primary{
+  color:#1a1208;background:linear-gradient(135deg,var(--orange),var(--orange2));
+  box-shadow:0 12px 30px -14px rgba(255,138,61,.85);
+}
+.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06)}
+.btn-ghost{
+  color:var(--text);background:rgba(255,255,255,.02);border:1px solid var(--line2);
+}
+.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(45,212,191,.55);color:var(--teal-soft)}
+.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:.87rem;color:var(--muted)}
+.hero-meta li{display:flex;align-items:center;gap:9px}
+.hero-meta li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
+
+/* ===== CARD ===== */
+.card{
+  position:relative;border:1px solid var(--line);border-radius:var(--radius);
+  background:linear-gradient(180deg,rgba(18,32,58,.9),rgba(11,20,40,.92));
+  transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
+}
+.card:hover{
+  transform:translateY(-4px);border-color:rgba(255,138,61,.36);
+  box-shadow:0 24px 54px -28px rgba(0,0,0,.95);
+}
+.hero-card{padding:26px;overflow:hidden}
+.hero-card::before{
+  content:"";position:absolute;inset:0 0 auto 0;height:2px;
+  background:linear-gradient(90deg,var(--orange),var(--teal),transparent);
+}
+.profile-head{display:flex;align-items:center;gap:14px}
+.mono{
+  width:54px;height:54px;flex:none;display:grid;place-items:center;border-radius:16px;
+  font-weight:800;font-size:1.02rem;letter-spacing:.04em;color:#c7fff8;
+  background:linear-gradient(135deg,rgba(45,212,191,.24),rgba(255,138,61,.2));
+  border:1px solid rgba(45,212,191,.34);
+}
+.profile-head h3{font-size:1rem;line-height:1.3;letter-spacing:-.01em}
+.profile-head p{font-size:.8rem;color:var(--muted)}
+.divider{height:1px;background:var(--line);margin:20px 0}
+.kv{display:flex;justify-content:space-between;gap:18px;padding:11px 0;font-size:.88rem;border-bottom:1px dashed rgba(255,255,255,.07)}
+.kv:last-child{border-bottom:0;padding-bottom:0}
+.kv span:first-child{color:var(--muted);flex:none}
+.kv span:last-child{text-align:right;font-weight:500}
+.kv .accent{color:var(--orange-soft)}
+
+/* ===== SECTION ===== */
+.section{padding:clamp(56px,7vw,84px) 0}
+.section-head{margin-bottom:clamp(28px,4vw,42px);max-width:720px}
+.kicker{
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;
+  font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);
+}
+.kicker::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,var(--orange),var(--teal))}
+.section h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.16;letter-spacing:-.025em;font-weight:800}
+
+/* ===== TENTANG ===== */
+.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,52px);align-items:start}
+.about-text p{color:var(--muted);font-size:1.02rem}
+.about-text p+p{margin-top:16px}
+.about-text strong{color:var(--text);font-weight:600}
+.about-text .hl{color:var(--orange-soft);font-weight:600}
+.tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.tag{
+  padding:8px 14px;border-radius:999px;font-size:.82rem;color:#cbd7ee;
+  border:1px solid var(--line2);background:rgba(255,255,255,.02);transition:border-color .25s ease,color .25s ease;
+}
+.tag:hover{border-color:rgba(45,212,191,.5);color:var(--teal-soft)}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:14px;align-items:flex-start;padding:20px 22px}
+.fact-icon{
+  width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:11px;
+  font-size:.95rem;color:var(--teal-soft);background:rgba(45,212,191,.12);
+  border:1px solid rgba(45,212,191,.28);
+}
+.fact:nth-child(2) .fact-icon{color:var(--orange-soft);background:rgba(255,138,61,.12);border-color:rgba(255,138,61,.3)}
+.fact h4{font-size:.94rem;letter-spacing:-.01em;margin-bottom:3px}
+.fact p{font-size:.85rem;color:var(--muted);line-height:1.55}
+
+/* ===== GRID KEAHLIAN ===== */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.skill{
+  display:flex;align-items:center;gap:11px;padding:14px 16px;font-size:.88rem;
+  border:1px solid var(--line);border-radius:14px;background:rgba(13,24,46,.7);
+  transition:border-color .25s ease,transform .25s ease,background .25s ease;
+}
+.skill::before{
+  content:"";width:7px;height:7px;flex:none;border-radius:50%;
+  background:linear-gradient(135deg,var(--orange),var(--teal));
+}
+.skill:hover{transform:translateY(-2px);border-color:rgba(255,138,61,.4);background:rgba(16,30,56,.85)}
+
+/* ===== REVEAL ===== */
+.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.js .reveal.in{opacity:1;transform:none}
+
+/* ===== RESPONSIF ===== */
+@media (max-width:940px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:560px}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:680px){
+  html{scroll-padding-top:72px}
+  .nav-inner{height:62px}
+  .nav-links{display:none}
+  .nav-cta{padding:8px 14px;font-size:.8rem}
+  .hero{padding-top:44px}
+  .hero-actions .btn{flex:1 1 100%}
+  .hero-card{padding:20px}
+  .fact{padding:16px 18px}
+  .kv{font-size:.84rem}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js .reveal{opacity:1;transform:none;transition:none}
+  .pulse{animation:none}
+}
+</style>
+<script>
+document.documentElement.classList.add('js');
+window.addEventListener('DOMContentLoaded',function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
+    });
+  },{threshold:.14,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+});
+</script>
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<header class="nav">
+  <div class="container nav-inner">
+    <a href="#beranda" class="brand">
+      <span class="brand-mark">Z</span>Zidan<span class="dot">.</span>
+    </a>
+    <nav class="nav-links" aria-label="Navigasi utama">
+      <a href="#tentang">Tentang</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#channel">Channel</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+    <a href="#channel" class="nav-cta">Lihat Channel</a>
+  </div>
+</header>
+
+<main>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="beranda">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow reveal"><span class="pulse"></span>Finance &amp; Operasional · Kreator Video Edukasi</p>
+      <h1 class="reveal" style="transition-delay:.06s">Zidan Bagus<br><span class="grad">Setiawan</span></h1>
+      <p class="lead reveal" style="transition-delay:.12s">
+        Staf <strong>Finance &amp; Operasional</strong> di PT. Bayungraya Lalan Agency —
+        <strong>ship agency</strong> di Palembang. Di luar jam kerja, saya mengemas
+        pelajaran keuangan dan operasional menjadi <strong>video edukasi</strong> yang mudah dicerna.
+      </p>
+      <div class="hero-actions reveal" style="transition-delay:.18s">
+        <a href="#channel" class="btn btn-primary">Lihat Channel <span aria-hidden="true">→</span></a>
+        <a href="#tentang" class="btn btn-ghost">Tentang Saya</a>
+      </div>
+      <ul class="hero-meta reveal" style="transition-delay:.24s">
+        <li>Tegalan, Jawa Tengah</li>
+        <li>Ship Agency · Palembang</li>
+        <li>Video Edukasi</li>
+      </ul>
+    </div>
+
+    <aside class="hero-card card reveal" style="transition-delay:.2s" aria-label="Ringkasan profil">
+      <div class="profile-head">
+        <div class="mono">ZBS</div>
+        <div>
+          <h3>Zidan Bagus Setiawan</h3>
+          <p>Finance &amp; Operations · Video Educator</p>
+        </div>
+      </div>
+      <div class="divider"></div>
+      <div class="kv"><span>Lokasi</span><span>Tegalan, Jawa Tengah</span></div>
+      <div class="kv"><span>Peran</span><span>Staf Finance &amp; Operasional</span></div>
+      <div class="kv"><span>Perusahaan</span><span>PT. Bayungraya Lalan Agency</span></div>
+      <div class="kv"><span>Bidang</span><span class="accent">Ship Agency — Palembang</span></div>
+      <div class="kv"><span>Fokus</span><span>Edukasi &amp; Administrasi</span></div>
+    </aside>
+  </div>
+</section>
+
+<!-- ===== TENTANG ===== -->
+<section class="section" id="tentang">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="kicker">01 — Tentang</p>
+      <h2>Menjaga alur kerja tetap rapi,<br>di darat maupun di layar.</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Saya <strong>Zidan Bagus Setiawan</strong>, bertempat tinggal di Tegalan, Jawa Tengah.
+          Sehari-hari saya bekerja sebagai <strong>Staf Finance &amp; Operasional</strong> di
+          <strong>PT. Bayungraya Lalan Agency</strong>, sebuah perusahaan <span class="hl">ship agency</span>
+          berbasis di Palembang. Pekerjaan ini menuntut ketelitian dalam administrasi keuangan,
+          pencatatan transaksi, alur dokumen, serta koordinasi operasional yang cepat dan akurat.
+        </p>
+        <p>
+          Dari pengalaman itu saya melihat banyak proses yang sebenarnya bisa dipahami siapa saja
+          jika dijelaskan dengan bahasa sederhana. Karena itu saya aktif sebagai
+          <strong>kreator video edukasi</strong> — membagikan penjelasan ringkas seputar literasi
+          keuangan, administrasi, dan operasional kepada audiens yang lebih luas.
+        </p>
+        <div class="tag-row">
+          <span class="tag">Finance Administration</span>
+          <span class="tag">Operasional</span>
+          <span class="tag">Ship Agency</span>
+          <span class="tag">Video Edukasi</span>
+          <span class="tag">Dokumentasi</span>
+        </div>
+      </div>
+
+      <div class="facts">
+        <article class="fact card reveal">
+          <div class="fact-icon" aria-hidden="true">₊</div>
+          <div>
+            <h4>Finance &amp; Operasional</h4>
+            <p>Administrasi, pencatatan, dan koordinasi harian di PT. Bayungraya Lalan Agency.</p>
+          </div>
+        </article>
+        <article class="fact card reveal" style="transition-delay:.08s">
+          <div class="fact-icon" aria-hidden="true">◈</div>
+          <div>
+            <h4>Ship Agency · Palembang</h4>
+            <p>Terbiasa bekerja dengan ritme operasional kapal, dokumen, dan kebutuhan klien.</p>
+          </div>
+        </article>
+        <article class="fact card reveal" style="transition-delay:.16s">
+          <div class="fact-icon" aria-hidden="true">▶</div>
+          <div>
+            <h4>Kreator Video Edukasi</h4>
+            <p>Menjelaskan topik keuangan dan operasional dengan bahasa yang sederhana dan visual.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="channel" class="section">
+  <div class="container">
+    <h2>Channel</h2>
+    <p>Dua channel dengan fokus berbeda: sains 3D berbahasa Indonesia dan cerita peta berbahasa Inggris.</p>
+    <div class="grid">
+      <article class="card reveal">
+        <h3>BedahDalam 3D</h3>
+        <p>Edukasi sains 3D cutaway berbahasa Indonesia. Menjelaskan cara kerja benda dan tubuh dari dalam melalui video pendek harian.</p>
+        <p>Format: video pendek harian, visual 3D cutaway, bahasa Indonesia.</p>
+        <p>
+          <a class="btn" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener">YouTube</a>
+          <a class="btn" href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener">Facebook</a>
+        </p>
+      </article>
+      <article class="card reveal">
+        <h3>Drawn Wrong</h3>
+        <p><em>“The map is wrong. Here's why.”</em> Geography map stories internasional berbahasa Inggris, membedah peta yang keliru dan alasan di baliknya.</p>
+        <p>Format: cerita peta, perspektif internasional, bahasa Inggris.</p>
+        <p>
+          <a class="btn" href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener">YouTube</a>
+          <a class="btn" href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener">Facebook</a>
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="keahlian" class="section">
+  <div class="container">
+    <h2>Keahlian</h2>
+    <div class="grid">
+      <article class="card reveal">
+        <h3>Video Pendek 3D Explainer</h3>
+        <p>Konsep, naskah, dan produksi video pendek 3D explainer. Menyederhanakan materi rumit menjadi visual yang mudah dipahami.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Otomasi Data Keuangan</h3>
+        <p>Otomasi data keuangan menggunakan Excel dan Python untuk pengolahan, validasi, serta pelaporan yang lebih cepat dan konsisten.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Administrasi Keuangan Operasional</h3>
+        <p>Pencatatan, rekonsiliasi, dan administrasi keuangan operasional harian dengan alur kerja yang rapi dan terdokumentasi.</p>
+      </article>
+      <article class="card reveal">
+        <h3>Riset &amp; Verifikasi Fakta</h3>
+        <p>Riset dan verifikasi fakta dengan dua sumber untuk memastikan informasi yang disampaikan akurat dan dapat dipertanggungjawabkan.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="kontak" class="section">
+  <div class="container">
+    <h2>Kontak</h2>
+    <p>Terhubung melalui channel resmi berikut:</p>
+    <div class="card reveal">
+      <h3>BedahDalam 3D</h3>
+      <p>
+        <a class="btn" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn" href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+    <div class="card reveal">
+      <h3>Drawn Wrong</h3>
+      <p>
+        <a class="btn" href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener">YouTube</a>
+        <a class="btn" href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener">Facebook</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <p>© 2026 Zidan Bagus Setiawan · Tegalan, Jawa Tengah.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var reveals = document.querySelectorAll('.reveal');
+    if (!('IntersectionObserver' in window)) {
+      reveals.forEach(function (el) { el.classList.add('visible'); });
+      return;
+    }
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach(function (el) { observer.observe(el); });
+  })();
+</script>
+</body>
+</html>
