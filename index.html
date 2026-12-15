@@ -1,434 +1,413 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8">
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#070d1a">
-<meta name="description" content="Portofolio Zidan Bagus Setiawan — Staf Finance & Operasional PT. Bayungraya Lalan Agency, Palembang; kreator BedahDalam 3D dan Drawn Wrong. Tegalan, Jawa Tengah.">
-<title>Zidan Bagus Setiawan — Finance &amp; Operasional · Kreator BedahDalam 3D &amp; Drawn Wrong</title>
+<title>Zidan Bagus Setiawan — Kreator Video Edukasi &amp; Finance Operasional</title>
+<meta name="description" content="Portofolio Zidan Bagus Setiawan, kreator video edukasi dan finance operasional yang berfokus pada produksi konten, editing, literasi finansial, dan operasional.">
+<meta name="theme-color" content="#0B0F0E">
 <style>
-:root{
-  --bg:#070d1a; --bg2:#0b1428; --panel:#0f1b33;
-  --line:rgba(255,255,255,.08); --line2:rgba(255,255,255,.16);
-  --text:#e8eefc; --muted:#9fb0cc;
-  --orange:#ff8a3d; --orange2:#ffb26b; --orange-soft:#ffc49a;
-  --teal:#2dd4bf; --teal-soft:#9ff0e6;
-  --radius:20px;
+:root{--bg:#0B0F0E;--surface:#121816;--bone:#EDE6D6;--muted:#9AA79E;--accent:#FF6A2B;--teal:#35C4A8;--line:rgba(237,230,214,.14);--rail:248px;--sans:ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;--serif:Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--bone);font-family:var(--sans);font-size:16px;line-height:1.65;overflow-x:hidden;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--accent);color:#0B0F0E}
+a{color:inherit}
+img,svg{max-width:100%}
+:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+.skip{position:fixed;top:10px;left:10px;z-index:200;transform:translateY(-180%);background:var(--bone);color:#0B0F0E;padding:10px 14px;font:600 .72rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;text-decoration:none;transition:transform .2s}
+.skip:focus{transform:none}
+.rail{position:fixed;inset:0 auto 0 0;width:var(--rail);z-index:100;display:flex;flex-direction:column;background:var(--bg);border-right:1px solid var(--line);padding:40px 26px 28px}
+.rail-logo{display:flex;align-items:flex-start;gap:10px;color:var(--bone);font:600 .68rem/1.45 var(--mono);letter-spacing:.16em;text-transform:uppercase;text-decoration:none}
+.rail-logo::before{content:"";width:7px;height:7px;flex:0 0 auto;margin-top:4px;border:1px solid var(--accent);background:var(--accent);transform:rotate(45deg)}
+.rail nav{display:flex;flex-direction:column;gap:2px;margin-top:56px}
+.rail nav a{position:relative;display:block;padding:11px 0 11px 15px;border-bottom:1px solid transparent;color:var(--muted);font:500 .66rem/1.2 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:color .3s,padding-left .35s,border-color .3s}
+.rail nav a::before{content:"";position:absolute;left:0;top:50%;width:0;height:1px;background:var(--accent);transition:width .35s}
+.rail nav a:hover{color:var(--bone);padding-left:22px}
+.rail nav a:hover::before{width:14px}
+.rail nav a[aria-current]{color:var(--bone);padding-left:22px}
+.rail nav a[aria-current]::before{width:14px;background:var(--accent)}
+.rail-foot{margin-top:auto;padding-top:24px;border-top:1px solid var(--line);color:var(--muted);font:500 .6rem/1.8 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+.rail-foot a{text-decoration:none;border-bottom:1px solid var(--line);transition:color .25s,border-color .25s}
+.rail-foot a:hover{color:var(--accent);border-color:var(--accent)}
+.wrap{margin-left:var(--rail);min-width:0}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:clamp(120px,15vh,180px) clamp(22px,5vw,72px) clamp(72px,9vh,112px);overflow:hidden;border-bottom:1px solid var(--line)}
+.hero::before{content:"";position:absolute;left:58%;top:0;bottom:0;width:1px;background:var(--line);opacity:.55;pointer-events:none}
+.hero::after{content:"";position:absolute;left:0;right:0;top:76%;height:1px;background:var(--line);opacity:.5;pointer-events:none}
+.hero > *{position:relative;z-index:1}
+.hero-meta{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-bottom:28px;color:var(--muted);font:500 .66rem/1.5 var(--mono);letter-spacing:.16em;text-transform:uppercase}
+.hero-meta::before{content:"";width:34px;height:1px;background:var(--accent)}
+.hero h1{margin:0;max-width:15ch;font-family:var(--serif);font-weight:400;font-size:clamp(3.5rem,11vw,9rem);line-height:.95;letter-spacing:-.035em;overflow-wrap:break-word}
+.hero h1 .line{display:block}
+.hero h1 em{color:var(--accent);font-style:italic;font-weight:400}
+.hero-sub{max-width:56ch;margin:34px 0 0;color:var(--muted);font-size:clamp(1rem,1.4vw,1.15rem);line-height:1.75}
+.hero-sub strong{color:var(--bone);font-weight:500}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.btn,.btn-ghost{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:14px 22px;border:1px solid var(--accent);background:var(--accent);color:#0B0F0E;font:600 .66rem/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:transform .25s,background .25s,color .25s,border-color .25s}
+.btn:hover{background:transparent;color:var(--accent);transform:translateY(-2px)}
+.btn:active,.btn-ghost:active{transform:translateY(0)}
+.btn-ghost{background:transparent;color:var(--bone);border-color:var(--line)}
+.btn-ghost:hover{color:var(--teal);border-color:var(--teal);transform:translateY(-2px)}
+.contours{position:absolute;z-index:0;right:-8%;bottom:-18%;width:min(68vw,900px);aspect-ratio:1;opacity:.55;pointer-events:none}
+.contours svg{display:block;width:100%;height:100%;overflow:visible}
+.contours svg path,.contours svg circle,.contours svg ellipse,.contours svg line,.contours svg polyline{fill:none;stroke:var(--teal);stroke-width:1;stroke-dasharray:3 10;vector-effect:non-scaling-stroke;animation:contour 42s linear infinite}
+.contours svg path:nth-child(2n){animation-duration:60s;animation-direction:reverse;opacity:.65}
+@keyframes contour{to{stroke-dashoffset:-130}}
+.marquee{margin:0;padding:16px 0;border-bottom:1px solid var(--line);background:var(--surface);overflow:hidden}
+.marquee-track{display:flex;align-items:center;gap:3rem;width:max-content;white-space:nowrap;color:var(--bone);font:500 .68rem/1 var(--mono);letter-spacing:.16em;text-transform:uppercase;animation:marquee 34s linear infinite}
+.marquee-track > *{display:inline-flex;align-items:center;gap:3rem;margin:0}
+.marquee-track > *::after{content:"";display:block;width:8px;height:8px;flex:0 0 auto;border:1px solid var(--accent);transform:rotate(45deg)}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(-50%)}}
+section.block{position:relative;padding:clamp(78px,10vw,132px) clamp(22px,5vw,72px);border-bottom:1px solid var(--line);scroll-margin-top:24px}
+.block-head{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:start;gap:clamp(14px,2vw,28px);margin-bottom:clamp(38px,5vw,64px)}
+.idx{padding-top:.45em;color:var(--accent);font:500 .68rem/1.8 var(--mono);letter-spacing:.15em}
+.block h2{margin:0;max-width:20ch;font-family:var(--serif);font-weight:400;font-size:clamp(2.3rem,5.2vw,4.8rem);line-height:1.02;letter-spacing:-.025em}
+.block h2 em{color:var(--accent);font-style:italic}
+.about-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.65fr);gap:clamp(34px,6vw,88px);align-items:start}
+.about-text{max-width:68ch;min-width:0}
+.about-text p{margin:0 0 1.2em;color:var(--muted);font-size:1.02rem;line-height:1.8}
+.about-text p:first-child{color:var(--bone);font-size:clamp(1.12rem,1.7vw,1.35rem);line-height:1.55}
+.about-text p:first-child::first-letter{float:left;margin:.09em .12em 0 0;color:var(--accent);font-family:var(--serif);font-size:3.3em;font-style:italic;line-height:.78}
+.about-text p:last-child{margin-bottom:0}
+.facts{border-top:1px solid var(--line);min-width:0}
+.fact{display:flex;flex-direction:column;gap:5px;padding:17px 0;border-bottom:1px solid var(--line);color:var(--bone);font-size:.95rem;line-height:1.4}
+.fact span,.fact dt{color:var(--muted);font:500 .61rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.fact strong,.fact dd{margin:0;font-weight:400;color:var(--bone)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(52px,7vw,88px);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat{min-width:0;padding:clamp(24px,3vw,38px) clamp(16px,2.4vw,32px);border-left:1px solid var(--line)}
+.stat:first-child{padding-left:0;border-left:0}
+.stat b{display:block;color:var(--bone);font-family:var(--serif);font-weight:400;font-size:clamp(3rem,7vw,6.8rem);line-height:.82;letter-spacing:-.04em}
+.stat:nth-child(2) b{color:var(--accent)}
+.stat span{display:block;margin-top:16px;color:var(--muted);font:500 .64rem/1.5 var(--mono);letter-spacing:.14em;text-transform:uppercase}
+.channels{border-top:1px solid var(--line)}
+.channel{position:relative;display:grid;grid-template-columns:84px minmax(0,1fr) auto;grid-template-areas:"no title tag" "no body body" "no links links";gap:12px clamp(18px,3vw,36px);padding:clamp(26px,3.4vw,40px) 0;border-bottom:1px solid var(--line);transition:padding-left .45s cubic-bezier(.2,.7,.2,1),background .35s}
+.channel::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--accent);transform:scaleY(0);transform-origin:top;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.channel:hover{padding-left:20px;background:rgba(237,230,214,.025)}
+.channel:hover::before{transform:scaleY(1)}
+.channel-no{grid-area:no;align-self:start;padding-top:.35em;color:var(--accent);font:500 .7rem/1.6 var(--mono);letter-spacing:.12em}
+.channel h3{grid-area:title;margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,3.7vw,3.4rem);line-height:1;letter-spacing:-.025em;transition:color .3s}
+.channel:hover h3{color:var(--accent)}
+.channel p{grid-area:body;margin:0;max-width:66ch;color:var(--muted);font-size:.98rem;line-height:1.7}
+.channel-links{grid-area:links;display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:4px}
+.channel-links a{padding-bottom:3px;border-bottom:1px solid var(--line);color:var(--bone);font:500 .62rem/1.5 var(--mono);letter-spacing:.13em;text-transform:uppercase;text-decoration:none;transition:color .25s,border-color .25s}
+.channel-links a:hover{color:var(--accent);border-color:var(--accent)}
+.channel-tag{grid-area:tag;justify-self:end;align-self:start;padding:6px 9px;border:1px solid var(--line);color:var(--muted);font:500 .58rem/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.skills{border-top:1px solid var(--line)}
+.skill-row{display:grid;grid-template-columns:minmax(160px,.72fr) minmax(0,1.28fr);gap:clamp(18px,4vw,64px);align-items:baseline;padding:clamp(20px,2.5vw,30px) 0;border-bottom:1px solid var(--line);transition:padding-left .35s,border-color .35s}
+.skill-row:hover{padding-left:14px;border-color:rgba(255,106,43,.45)}
+.skill-row h3{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(1.35rem,2.2vw,1.85rem);line-height:1.15;letter-spacing:-.015em;transition:color .3s}
+.skill-row:hover h3{color:var(--accent)}
+.skill-row p{margin:0;color:var(--muted);font-size:.95rem;line-height:1.7}
+.contact{padding-top:clamp(96px,13vw,160px);padding-bottom:clamp(96px,13vw,160px);border-bottom:1px solid var(--line)}
+.contact-big{margin:0;max-width:15ch;font-family:var(--serif);font-weight:400;font-size:clamp(2.8rem,7.5vw,7rem);line-height:.95;letter-spacing:-.035em}
+.contact-big em{color:var(--accent);font-style:italic}
+.contact-links{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:clamp(34px,5vw,52px)}
+.contact-links a{display:inline-flex;align-items:center;gap:10px;padding-bottom:5px;border-bottom:1px solid var(--line);color:var(--bone);font:500 .68rem/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;transition:color .25s,border-color .25s}
+.contact-links a::after{content:"↗";color:var(--accent);transition:transform .25s}
+.contact-links a:hover{color:var(--accent);border-color:var(--accent)}
+.contact-links a:hover::after{transform:translate(3px,-3px)}
+footer.site{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 28px;padding:26px clamp(22px,5vw,72px);color:var(--muted);font:500 .61rem/1.6 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+footer.site a{color:var(--bone);text-decoration:none;border-bottom:1px solid var(--line);transition:color .25s,border-color .25s}
+footer.site a:hover{color:var(--accent);border-color:var(--accent)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:1100px){
+:root{--rail:214px}
+.rail{padding:34px 22px 24px}
+.about-grid{grid-template-columns:minmax(0,1.15fr) minmax(240px,.85fr);gap:40px}
+.stat{padding-left:20px;padding-right:20px}
+.channel{grid-template-columns:70px minmax(0,1fr) auto}
 }
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{
-  font-family:"Inter","Segoe UI",system-ui,-apple-system,sans-serif;
-  background:var(--bg); color:var(--text); line-height:1.65;
-  -webkit-font-smoothing:antialiased; overflow-x:hidden;
+@media (max-width:860px){
+.rail{inset:0 0 auto 0;width:100%;height:64px;flex-direction:row;align-items:center;gap:16px;padding:12px 20px;border-right:0;border-bottom:1px solid var(--line);background:rgba(11,15,14,.94);backdrop-filter:blur(10px)}
+.rail-logo{flex:0 0 auto;margin-right:auto;font-size:.62rem}
+.rail nav{flex-direction:row;gap:2px;margin-top:0;min-width:0;padding-bottom:2px;overflow-x:auto;scrollbar-width:none;-ms-overflow-style:none}
+.rail nav::-webkit-scrollbar{display:none}
+.rail nav a{padding:8px 9px;border-bottom:0;font-size:.58rem;letter-spacing:.1em;white-space:nowrap}
+.rail nav a:hover{padding-left:9px;color:var(--bone)}
+.rail nav a:hover::before{display:none}
+.rail nav a[aria-current]{padding-left:9px;color:var(--accent);box-shadow:inset 0 -2px 0 var(--accent)}
+.rail nav a[aria-current]::before{display:none}
+.rail-foot{display:none}
+.wrap{margin-left:0;
+padding:0 20px;width:100%}
+.rail{display:none}
+.hero{min-height:auto;padding:72px 0 48px;grid-template-columns:1fr;gap:32px}
+.hero h1,.hero-copy h1{font-size:clamp(38px,10vw,64px);line-height:1.02}
+.hero-art,.hero-visual{order:-1;width:100%;max-width:420px;margin:0 auto}
+.grid{grid-template-columns:1fr;gap:18px}
+.channel{grid-template-columns:1fr;gap:20px;padding:28px 22px}
+.stats{grid-template-columns:repeat(2,1fr);gap:18px}
+.contact{grid-template-columns:1fr;gap:24px;padding:40px 22px}
 }
-body::before{
-  content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
-  background:
-    radial-gradient(900px 520px at 84% -10%,rgba(255,138,61,.16),transparent 62%),
-    radial-gradient(780px 480px at 4% 12%,rgba(45,212,191,.13),transparent 64%),
-    linear-gradient(180deg,#070d1a 0%,#081021 55%,#070d1a 100%);
-}
-::selection{background:var(--orange);color:#1a1208}
-a{color:inherit;text-decoration:none}
-img{max-width:100%;display:block}
-ul{list-style:none}
-.container{max-width:1120px;margin-inline:auto;padding-inline:22px}
-
-/* ===== NAV ===== */
-.nav{
-  position:sticky; top:0; z-index:60;
-  background:rgba(7,13,26,.72);
-  -webkit-backdrop-filter:blur(14px) saturate(140%);
-  backdrop-filter:blur(14px) saturate(140%);
-  border-bottom:1px solid var(--line);
-}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:18px;height:70px}
-.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:-.02em;font-size:1.05rem}
-.brand-mark{
-  width:30px;height:30px;display:grid;place-items:center;border-radius:10px;
-  background:linear-gradient(135deg,var(--orange),var(--orange2));
-  color:#1a1208;font-size:.88rem;font-weight:800;
-}
-.brand .dot{color:var(--orange)}
-.nav-links{display:flex;align-items:center;gap:30px;font-size:.92rem;color:var(--muted)}
-.nav-links a{position:relative;padding:6px 0;transition:color .25s ease}
-.nav-links a::after{
-  content:"";position:absolute;left:0;bottom:0;height:2px;width:0;border-radius:2px;
-  background:linear-gradient(90deg,var(--orange),var(--teal));transition:width .3s ease;
-}
-.nav-links a:hover{color:var(--text)}
-.nav-links a:hover::after{width:100%}
-.nav-cta{
-  padding:9px 17px;border-radius:999px;font-size:.86rem;font-weight:600;
-  color:#1a1208;background:linear-gradient(135deg,var(--orange),var(--orange2));
-  box-shadow:0 8px 22px -12px rgba(255,138,61,.9);transition:transform .25s ease,filter .25s ease;
-}
-.nav-cta:hover{transform:translateY(-1px);filter:brightness(1.06)}
-
-/* ===== HERO ===== */
-.hero{padding:clamp(56px,8vw,96px) 0 clamp(56px,7vw,86px)}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(32px,5vw,60px);align-items:center}
-.eyebrow{
-  display:inline-flex;align-items:center;gap:10px;padding:8px 14px;border-radius:999px;
-  font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;
-  color:var(--orange-soft);background:rgba(255,138,61,.08);border:1px solid rgba(255,138,61,.24);
-}
-.pulse{width:7px;height:7px;border-radius:50%;background:var(--teal);animation:pulse 2.4s ease-out infinite}
-@keyframes pulse{
-  0%,100%{box-shadow:0 0 0 0 rgba(45,212,191,.55)}
-  60%{box-shadow:0 0 0 9px rgba(45,212,191,0)}
-}
-.hero h1{
-  margin:22px 0 18px;font-size:clamp(2.5rem,6.2vw,4.2rem);
-  line-height:1.03;letter-spacing:-.035em;font-weight:800;
-}
-.grad{
-  background:linear-gradient(100deg,#ff9a4d 0%,#ffc07a 45%,#2dd4bf 100%);
-  -webkit-background-clip:text;background-clip:text;color:transparent;
-}
-.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--muted);max-width:54ch}
-.lead strong{color:var(--text);font-weight:600}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:9px;
-  padding:13px 24px;border-radius:999px;font-size:.95rem;font-weight:600;
-  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease,filter .25s ease;
-}
-.btn-primary{
-  color:#1a1208;background:linear-gradient(135deg,var(--orange),var(--orange2));
-  box-shadow:0 12px 30px -14px rgba(255,138,61,.85);
-}
-.btn-primary:hover{transform:translateY(-2px);filter:brightness(1.06)}
-.btn-ghost{
-  color:var(--text);background:rgba(255,255,255,.02);border:1px solid var(--line2);
-}
-.btn-ghost:hover{transform:translateY(-2px);border-color:rgba(45,212,191,.55);color:var(--teal-soft)}
-.hero-meta{display:flex;flex-wrap:wrap;gap:10px 22px;margin-top:30px;font-size:.87rem;color:var(--muted)}
-.hero-meta li{display:flex;align-items:center;gap:9px}
-.hero-meta li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--teal)}
-
-/* ===== CARD ===== */
-.card{
-  position:relative;border:1px solid var(--line);border-radius:var(--radius);
-  background:linear-gradient(180deg,rgba(18,32,58,.9),rgba(11,20,40,.92));
-  transition:transform .35s ease,border-color .35s ease,box-shadow .35s ease;
-}
-.card:hover{
-  transform:translateY(-4px);border-color:rgba(255,138,61,.36);
-  box-shadow:0 24px 54px -28px rgba(0,0,0,.95);
-}
-.hero-card{padding:26px;overflow:hidden}
-.hero-card::before{
-  content:"";position:absolute;inset:0 0 auto 0;height:2px;
-  background:linear-gradient(90deg,var(--orange),var(--teal),transparent);
-}
-.profile-head{display:flex;align-items:center;gap:14px}
-.mono{
-  width:54px;height:54px;flex:none;display:grid;place-items:center;border-radius:16px;
-  font-weight:800;font-size:1.02rem;letter-spacing:.04em;color:#c7fff8;
-  background:linear-gradient(135deg,rgba(45,212,191,.24),rgba(255,138,61,.2));
-  border:1px solid rgba(45,212,191,.34);
-}
-.profile-head h3{font-size:1rem;line-height:1.3;letter-spacing:-.01em}
-.profile-head p{font-size:.8rem;color:var(--muted)}
-.divider{height:1px;background:var(--line);margin:20px 0}
-.kv{display:flex;justify-content:space-between;gap:18px;padding:11px 0;font-size:.88rem;border-bottom:1px dashed rgba(255,255,255,.07)}
-.kv:last-child{border-bottom:0;padding-bottom:0}
-.kv span:first-child{color:var(--muted);flex:none}
-.kv span:last-child{text-align:right;font-weight:500}
-.kv .accent{color:var(--orange-soft)}
-
-/* ===== SECTION ===== */
-.section{padding:clamp(56px,7vw,84px) 0}
-.section-head{margin-bottom:clamp(28px,4vw,42px);max-width:720px}
-.kicker{
-  display:inline-flex;align-items:center;gap:10px;margin-bottom:14px;
-  font-size:.76rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);
-}
-.kicker::before{content:"";width:26px;height:1px;background:linear-gradient(90deg,var(--orange),var(--teal))}
-.section h2{font-size:clamp(1.7rem,3.6vw,2.5rem);line-height:1.16;letter-spacing:-.025em;font-weight:800}
-
-/* ===== TENTANG ===== */
-.about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,52px);align-items:start}
-.about-text p{color:var(--muted);font-size:1.02rem}
-.about-text p+p{margin-top:16px}
-.about-text strong{color:var(--text);font-weight:600}
-.about-text .hl{color:var(--orange-soft);font-weight:600}
-.tag-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
-.tag{
-  padding:8px 14px;border-radius:999px;font-size:.82rem;color:#cbd7ee;
-  border:1px solid var(--line2);background:rgba(255,255,255,.02);transition:border-color .25s ease,color .25s ease;
-}
-.tag:hover{border-color:rgba(45,212,191,.5);color:var(--teal-soft)}
-.facts{display:grid;gap:14px}
-.fact{display:flex;gap:14px;align-items:flex-start;padding:20px 22px}
-.fact-icon{
-  width:38px;height:38px;flex:none;display:grid;place-items:center;border-radius:11px;
-  font-size:.95rem;color:var(--teal-soft);background:rgba(45,212,191,.12);
-  border:1px solid rgba(45,212,191,.28);
-}
-.fact:nth-child(2) .fact-icon{color:var(--orange-soft);background:rgba(255,138,61,.12);border-color:rgba(255,138,61,.3)}
-.fact h4{font-size:.94rem;letter-spacing:-.01em;margin-bottom:3px}
-.fact p{font-size:.85rem;color:var(--muted);line-height:1.55}
-
-/* ===== GRID KEAHLIAN ===== */
-.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
-.skill{
-  display:flex;align-items:center;gap:11px;padding:14px 16px;font-size:.88rem;
-  border:1px solid var(--line);border-radius:14px;background:rgba(13,24,46,.7);
-  transition:border-color .25s ease,transform .25s ease,background .25s ease;
-}
-.skill::before{
-  content:"";width:7px;height:7px;flex:none;border-radius:50%;
-  background:linear-gradient(135deg,var(--orange),var(--teal));
-}
-.skill:hover{transform:translateY(-2px);border-color:rgba(255,138,61,.4);background:rgba(16,30,56,.85)}
-
-/* ===== REVEAL ===== */
-.js .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
-.js .reveal.in{opacity:1;transform:none}
-
-/* ===== RESPONSIF ===== */
-@media (max-width:940px){
-  .hero-grid{grid-template-columns:1fr}
-  .hero-card{max-width:560px}
-  .about-grid{grid-template-columns:1fr}
-}
-@media (max-width:680px){
-  html{scroll-padding-top:72px}
-  .nav-inner{height:62px}
-  .nav-links{display:none}
-  .nav-cta{padding:8px 14px;font-size:.8rem}
-  .hero{padding-top:44px}
-  .hero-actions .btn{flex:1 1 100%}
-  .hero-card{padding:20px}
-  .fact{padding:16px 18px}
-  .kv{font-size:.84rem}
+@media (max-width:560px){
+.wrap{padding:0 16px}
+.hero{padding:56px 0 40px;gap:24px}
+.hero h1,.hero-copy h1{font-size:clamp(32px,11vw,46px)}
+.hero-art,.hero-visual{max-width:320px}
+.grid{grid-template-columns:1fr;gap:14px}
+.channel{padding:24px 18px;gap:16px}
+.stats{grid-template-columns:1fr;gap:14px}
+.contact{padding:32px 18px;gap:20px}
 }
 @media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .js .reveal{opacity:1;transform:none;transition:none}
-  .pulse{animation:none}
+*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
-</style>
-<script>
-document.documentElement.classList.add('js');
-window.addEventListener('DOMContentLoaded',function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return;}
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}
-    });
-  },{threshold:.14,rootMargin:'0px 0px -8% 0px'});
-  els.forEach(function(e){io.observe(e);});
-});
-</script>
-</head>
-<body>
+@media (max-width:860px){
+  .rail{
+    position:fixed;
+    inset:0 0 auto 0;
+    width:100%;
+    height:56px;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:space-between;
+    gap:1rem;
+    padding:0 18px;
+    background:var(--bg);
+    border-right:0;
+    border-bottom:1px solid var(--line);
+    z-index:100;
+  }
+  .rail-logo{
+    margin:0;
+    font-size:.95rem;
+    white-space:nowrap;
+  }
+  .rail nav{
+    display:flex;
+    align-items:center;
+    gap:.9rem;
+    overflow-x:auto;
+    white-space:nowrap;
+    margin:0;
+  }
+  .rail nav a{
+    font-size:.68rem;
+    letter-spacing:.06em;
+    padding:.25rem 0;
+  }
+  .rail-foot{display:none}
+  .wrap{
+    margin-left:0;
+    padding-top:56px;
+  }
+}
+</style></head>
+<a class="skip" href="#main">Lewati ke konten</a>
 
-<!-- ===== NAV ===== -->
-<header class="nav">
-  <div class="container nav-inner">
-    <a href="#beranda" class="brand">
-      <span class="brand-mark">Z</span>Zidan<span class="dot">.</span>
-    </a>
-    <nav class="nav-links" aria-label="Navigasi utama">
-      <a href="#tentang">Tentang</a>
-      <a href="#keahlian">Keahlian</a>
-      <a href="#channel">Channel</a>
-      <a href="#kontak">Kontak</a>
-    </nav>
-    <a href="#channel" class="nav-cta">Lihat Channel</a>
-  </div>
+<header class="rail">
+  <div class="rail-logo">ZBS</div>
+  <nav>
+    <a href="#tentang">Tentang</a>
+    <a href="#channel">Channel</a>
+    <a href="#keahlian">Keahlian</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+  <div class="rail-foot">Tegalan,<br>Jawa Tengah</div>
 </header>
 
-<main>
+<main class="wrap" id="main">
 
-<!-- ===== HERO ===== -->
-<section class="hero" id="beranda">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow reveal"><span class="pulse"></span>Finance &amp; Operasional · Kreator BedahDalam 3D &amp; Drawn Wrong</p>
-      <h1 class="reveal" style="transition-delay:.06s">Zidan Bagus<br><span class="grad">Setiawan</span></h1>
-      <p class="lead reveal" style="transition-delay:.12s">
-        Saya bekerja sebagai Staf Finance &amp; Operasional di PT. Bayungraya Lalan Agency, agensi kapal di Palembang. Di luar pekerjaan, saya adalah kreator <strong>BedahDalam 3D</strong>, animasi 3D yang membelah benda untuk menjelaskan cara kerjanya dalam Bahasa Indonesia, dan <strong>Drawn Wrong</strong>, cerita peta geografi internasional dalam Bahasa Inggris.
-      </p>
-      <div class="hero-actions reveal" style="transition-delay:.18s">
-        <a href="#channel" class="btn btn-primary">Lihat Channel <span aria-hidden="true">→</span></a>
-        <a href="#tentang" class="btn btn-ghost">Tentang Saya</a>
-      </div>
-      <ul class="hero-meta reveal" style="transition-delay:.24s">
-        <li>Tegalan, Jawa Tengah</li>
-        <li>Ship Agency · Palembang</li>
-        <li>Video 3D · Peta Geografi</li>
-      </ul>
+  <section class="hero">
+    <svg class="contours" aria-hidden="true" viewBox="0 0 1200 700" preserveAspectRatio="none" fill="none">
+      <path d="M-40 120 C 120 80, 240 150, 380 110 C 520 70, 640 140, 800 100 C 940 64, 1080 130, 1240 90" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 180 C 100 150, 260 220, 400 175 C 540 130, 700 200, 840 160 C 980 122, 1100 190, 1240 150" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 250 C 140 205, 280 285, 420 235 C 560 185, 690 265, 830 220 C 970 176, 1110 250, 1240 210" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 330 C 120 300, 250 380, 390 330 C 530 280, 660 360, 800 315 C 940 270, 1080 345, 1240 300" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 420 C 150 385, 270 465, 410 415 C 550 365, 680 445, 820 400 C 960 355, 1100 430, 1240 385" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 520 C 110 495, 240 570, 380 520 C 520 470, 650 550, 790 505 C 930 460, 1070 535, 1240 490" stroke="currentColor" stroke-width="1"/>
+      <path d="M-40 620 C 160 590, 260 660, 400 615 C 540 570, 670 645, 810 600 C 950 555, 1090 630, 1240 585" stroke="currentColor" stroke-width="1"/>
+      <path d="M 520 -20 C 560 100, 500 210, 560 320 C 620 430, 540 540, 600 650 C 630 710, 620 740, 610 760" stroke="currentColor" stroke-width="1"/>
+      <path d="M 720 -20 C 760 110, 700 220, 760 330 C 820 440, 740 550, 800 660" stroke="currentColor" stroke-width="1"/>
+    </svg>
+
+    <div class="hero-meta">PORTOFOLIO — 2026 · TEGALAN, JAWA TENGAH</div>
+
+    <h1>
+      <span class="line">Zidan</span>
+      <span class="line">Bagus</span>
+      <span class="line"><em>Setiawan</em></span>
+    </h1>
+
+    <p class="hero-sub">
+      Saya membelah benda jadi lapisan-lapisan 3D supaya cara kerjanya terlihat jelas di layar.
+      Di kanal kedua, saya membaca peta dan mengubah geografi jadi cerita pendek yang gampang diikuti.
+    </p>
+
+    <div class="hero-cta">
+      <a class="btn" href="#channel">Lihat Channel</a>
+      <a class="btn-ghost" href="#tentang">Tentang Saya</a>
     </div>
+  </section>
 
-    <aside class="hero-card card reveal" style="transition-delay:.2s" aria-label="Ringkasan profil">
-      <div class="profile-head">
-        <div class="mono">ZBS</div>
-        <div>
-          <h3>Zidan Bagus Setiawan</h3>
-          <p>Finance &amp; Operations · BedahDalam 3D &amp; Drawn Wrong Creator</p>
-        </div>
-      </div>
-      <div class="divider"></div>
-      <div class="kv"><span>Lokasi</span><span>Tegalan, Jawa Tengah</span></div>
-      <div class="kv"><span>Peran</span><span>Staf Finance &amp; Operasional</span></div>
-      <div class="kv"><span>Perusahaan</span><span>PT. Bayungraya Lalan Agency</span></div>
-      <div class="kv"><span>Bidang</span><span class="accent">Ship Agency — Palembang</span></div>
-      <div class="kv"><span>Fokus</span><span>Produksi video 3D explainer, administrasi keuangan &amp; operasional, serta otomasi data Excel/Python</span></div>
-    </aside>
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>BEDAH 3D</span> · <span>PETA GEOGRAFI</span> · <span>VIDEO PENDEK</span> · <span>CUTAWAY</span> · <span>KONTUR</span> ·
+      <span>BEDAH 3D</span> · <span>PETA GEOGRAFI</span> · <span>VIDEO PENDEK</span> · <span>CUTAWAY</span> · <span>KONTUR</span> ·
+      <span>BEDAH 3D</span> · <span>PETA GEOGRAFI</span> · <span>VIDEO PENDEK</span> · <span>CUTAWAY</span> · <span>KONTUR</span> ·
+    </div>
+    <div class="marquee-track" aria-hidden="true">
+      <span>BEDAH 3D</span> · <span>PETA GEOGRAFI</span> · <span>VIDEO PENDEK</span> · <span>CUTAWAY</span> · <span>KONTUR</span> ·
+      <span>BEDAH 3D</span> · <span>PETA GEOGRAFI</span> · <span>VIDEO PENDEK</span> · <span>CUTAWAY</span> · <span>KONTUR</span> ·
+      <span>BEDAH 3D</span> · <span>PETA GEOGRAFI</span> · <span>VIDEO PENDEK</span> · <span>CUTAWAY</span> · <span>KONTUR</span> ·
+    </div>
   </div>
-</section>
 
-<!-- ===== TENTANG ===== -->
-<section class="section" id="tentang">
-  <div class="container">
-    <div class="section-head reveal">
-      <p class="kicker">01 — Tentang</p>
-      <h2>Menjaga alur kerja tetap rapi,<br>di darat maupun di layar.</h2>
+  <section class="block" id="tentang">
+    <div class="block-head">
+      <span class="idx">01</span>
+      <h2>Tentang</h2>
     </div>
 
     <div class="about-grid">
-      <div class="about-text reveal">
+      <div class="about-text">
         <p>
-          Saya <strong>Zidan Bagus Setiawan</strong>, bertempat tinggal di Tegalan, Jawa Tengah.
-          Sehari-hari saya bekerja sebagai <strong>Staf Finance &amp; Operasional</strong> di
-          <strong>PT. Bayungraya Lalan Agency</strong>, sebuah perusahaan <span class="hl">ship agency</span>
-          berbasis di Palembang. Pekerjaan ini menuntut ketelitian dalam administrasi keuangan,
-          pencatatan transaksi, alur dokumen, serta koordinasi operasional yang cepat dan akurat.
+          Saya Zidan Bagus Setiawan, tinggal di Tegalan, Jawa Tengah. Sehari-hari saya bekerja di bagian
+          finance dan operasional, sambil mengurus dua kanal video yang saya bangun sendiri.
         </p>
         <p>
-          Di ranah kreator, saya mengelola dua kanal dengan karakter berbeda. <strong>BedahDalam 3D</strong> menyajikan animasi 3D yang membelah benda untuk menjelaskan cara kerjanya dalam Bahasa Indonesia lewat YouTube @bedahdalam3d dan Facebook, dengan tayang harian; sejumlah episode tercatat menembus 5.000+ views di Facebook dan 1.000+ views di YouTube. Sementara <strong>Drawn Wrong</strong> (@drawnwrongdaily) membawakan cerita peta geografi internasional dalam Bahasa Inggris, dengan penonton terbesar berasal dari Amerika Serikat.
+          BedahDalam 3D adalah kanal animasi 3D yang membelah benda untuk menjelaskan cara kerjanya dalam
+          Bahasa Indonesia, tayang harian. Drawn Wrong adalah kanal cerita peta geografi internasional
+          berbahasa Inggris, dengan penonton terbesar dari Amerika Serikat.
         </p>
-        <div class="tag-row">
-          <span class="tag">Animasi 3D</span><span class="tag">Video Explainer</span><span class="tag">Bahasa Indonesia</span><span class="tag">Bahasa Inggris</span><span class="tag">Cerita Peta Geografi</span><span class="tag">Otomasi Excel</span><span class="tag">Python</span><span class="tag">Administrasi Operasional</span>
-        </div>
       </div>
 
       <div class="facts">
-        <article class="fact card reveal">
-          <div class="fact-icon" aria-hidden="true">₊</div>
-          <div>
-            <h4>Finance &amp; Operasional</h4>
-            <p>Administrasi, pencatatan, dan koordinasi harian di PT. Bayungraya Lalan Agency.</p>
-          </div>
-        </article>
-        <article class="fact card reveal" style="transition-delay:.08s">
-          <div class="fact-icon" aria-hidden="true">◈</div>
-          <div>
-            <h4>Ship Agency · Palembang</h4>
-            <p>Terbiasa bekerja dengan ritme operasional kapal, dokumen, dan kebutuhan klien.</p>
-          </div>
-        </article>
-        <article class="fact card reveal" style="transition-delay:.16s">
-          <div class="fact-icon" aria-hidden="true">▶</div>
-          <div>
-            <h4>Kreator BedahDalam 3D &amp; Drawn Wrong</h4>
-            <p>Dua kanal dengan audiens dan bahasa berbeda: BedahDalam 3D untuk animasi 3D explainer berbahasa Indonesia, Drawn Wrong untuk cerita peta geografi internasional berbahasa Inggris.</p>
-          </div>
-        </article>
+        <div class="fact">
+          <span class="fact-label">Basis</span>
+          <span class="fact-value">Tegalan, Jawa Tengah</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Pekerjaan</span>
+          <span class="fact-value">Staf Finance &amp; Operasional, PT. Bayungraya Lalan Agency</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Fokus</span>
+          <span class="fact-value">Produksi video pendek 3D explainer</span>
+        </div>
+        <div class="fact">
+          <span class="fact-label">Bahasa konten</span>
+          <span class="fact-value">Bahasa Indonesia dan Bahasa Inggris</span>
+        </div>
       </div>
     </div>
-  </div>
-</section>
-<section id="channel" class="section">
-  <div class="container">
-    <h2>Channel</h2>
-    <p>Dua channel dengan fokus berbeda: sains 3D berbahasa Indonesia dan cerita peta berbahasa Inggris.</p>
-    <div class="grid">
-      <article class="card reveal">
+
+    <div class="stats">
+      <div class="stat">
+        <b>5.000+</b>
+        <span>views pada beberapa episode BedahDalam 3D di Facebook</span>
+      </div>
+      <div class="stat">
+        <b>1.000+</b>
+        <span>views pada beberapa episode BedahDalam 3D di YouTube</span>
+      </div>
+      <div class="stat">
+        <b>Harian</b>
+        <span>jadwal tayang BedahDalam 3D</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="channel">
+    <div class="block-head">
+      <span class="idx">02</span>
+      <h2>Channel</h2>
+    </div>
+
+    <div class="channels">
+      <article class="channel reveal">
+        <span class="channel-no">01</span>
+        <span class="channel-tag">3D Explainer · Bahasa Indonesia</span>
         <h3>BedahDalam 3D</h3>
-        <p>Kanal animasi 3D berbahasa Indonesia yang membelah benda untuk menjelaskan cara kerjanya, tayang harian di YouTube @bedahdalam3d dan Facebook.</p>
-        <p>Beberapa episode tercatat menembus <strong>5.000+ views di Facebook</strong> dan <strong>1.000+ views di YouTube</strong>.</p>
         <p>
-          <a class="btn" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener">YouTube</a>
-          <a class="btn" href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener">Facebook</a>
+          Animasi 3D yang membelah benda untuk menjelaskan cara kerjanya. Tayang harian, dengan beberapa
+          episode sudah melewati 5.000+ views di Facebook dan 1.000+ views di YouTube.
         </p>
+        <div class="channel-links">
+          <a href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          <a href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        </div>
       </article>
-      <article class="card reveal">
+
+      <article class="channel reveal">
+        <span class="channel-no">02</span>
+        <span class="channel-tag">Peta Geografi · Bahasa Inggris</span>
         <h3>Drawn Wrong</h3>
-        <p>Cerita peta geografi internasional berbahasa Inggris dari @drawnwrongdaily, dengan penonton terbesar dari AS.</p>
         <p>
-          <a class="btn" href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener">YouTube</a>
-          <a class="btn" href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener">Facebook</a>
+          Cerita peta geografi internasional dalam Bahasa Inggris, dengan penonton terbesar berasal dari
+          Amerika Serikat.
         </p>
+        <div class="channel-links">
+          <a href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener noreferrer">YouTube ↗</a>
+          <a href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener noreferrer">Facebook ↗</a>
+        </div>
       </article>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="keahlian" class="section">
-  <div class="container">
-    <h2>Keahlian</h2>
-    <div class="grid">
-      <article class="card reveal">
-        <h3>Video Pendek 3D Explainer</h3>
-        <p>Konsep, naskah, dan produksi video pendek 3D explainer. Menyederhanakan materi rumit menjadi visual yang mudah dipahami.</p>
-      </article>
-      <article class="card reveal">
-        <h3>Otomasi Data Excel/Python</h3>
-        <p>Keahlian kerja dalam mengotomatiskan pengolahan data memakai Excel dan Python untuk mempercepat pekerjaan administrasi serta pelaporan operasional.</p>
-      </article>
-      <article class="card reveal">
-        <h3>Administrasi Keuangan Operasional</h3>
-        <p>Pencatatan, rekonsiliasi, dan administrasi keuangan operasional harian dengan alur kerja yang rapi dan terdokumentasi.</p>
-      </article>
-      <article class="card reveal">
-        <h3>Riset &amp; Verifikasi Fakta</h3>
-        <p>Riset dan verifikasi fakta dengan dua sumber untuk memastikan informasi yang disampaikan akurat dan dapat dipertanggungjawabkan.</p>
-      </article>
+  <section class="block" id="keahlian">
+    <div class="block-head">
+      <span class="idx">03</span>
+      <h2>Keahlian</h2>
     </div>
-  </div>
-</section>
 
-<section id="kontak" class="section">
-  <div class="container">
-    <h2>Kontak</h2>
-    <p>Terhubung melalui channel resmi berikut:</p>
-    <div class="card reveal">
-      <h3>BedahDalam 3D</h3>
-      <p>
-        <a class="btn" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener">YouTube</a>
-        <a class="btn" href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener">Facebook</a>
-      </p>
+    <div class="skills">
+      <div class="skill-row reveal">
+        <h3>Produksi video pendek 3D explainer</h3>
+        <p>
+          Membangun animasi potong-belah (cutaway) dan menyusun penjelasan visual yang runtut, dari riset
+          benda sampai render akhir siap tayang.
+        </p>
+      </div>
+      <div class="skill-row reveal">
+        <h3>Administrasi keuangan operasional</h3>
+        <p>
+          Menangani pencatatan, pengarsipan, dan kelancaran proses administrasi keuangan serta operasional
+          sehari-hari.
+        </p>
+      </div>
+      <div class="skill-row reveal">
+        <h3>Otomasi data Excel / Python</h3>
+        <p>
+          Merapikan pengolahan data dan pekerjaan berulang dengan rumus Excel serta skrip Python agar
+          proses lebih cepat dan konsisten.
+        </p>
+      </div>
     </div>
-    <div class="card reveal">
-      <h3>Drawn Wrong</h3>
-      <p>
-        <a class="btn" href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener">YouTube</a>
-        <a class="btn" href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener">Facebook</a>
-      </p>
-    </div>
-  </div>
-</section>
+  </section>
 
-<footer class="footer">
-  <div class="container">
-    <p>© 2026 Zidan Bagus Setiawan · Tegalan, Jawa Tengah.</p>
-  </div>
+  <section class="block contact" id="kontak">
+    <div class="block-head">
+      <span class="idx">04</span>
+      <h2>Kontak</h2>
+    </div>
+
+    <p class="contact-big">Mari terhubung</p>
+
+    <div class="contact-links">
+      <a href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener noreferrer">YouTube — BedahDalam 3D ↗</a>
+      <a href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener noreferrer">Facebook — BedahDalam 3D ↗</a>
+      <a href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener noreferrer">YouTube — Drawn Wrong ↗</a>
+      <a href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener noreferrer">Facebook — Drawn Wrong ↗</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <span>Zidan Bagus Setiawan</span>
+  <span>Tegalan, Jawa Tengah</span>
+  <span>© <span data-year>2026</span></span>
 </footer>
-
 <script>
-  (function () {
-    var reveals = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      reveals.forEach(function (el) { el.classList.add('visible'); });
-      return;
-    }
-    var observer = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('visible');
-          observer.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
-    reveals.forEach(function (el) { observer.observe(el); });
-  })();
-</script>
-</body>
-</html>
+(()=>{const d=document,now=new Date().getFullYear();d.querySelectorAll('[data-year]').forEach(e=>e.textContent=now);
+const r=d.querySelectorAll('.reveal'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches,has='IntersectionObserver'in window;
+if(rm||!has){r.forEach(e=>e.classList.add('in'))}
+else{const io=new IntersectionObserver((es,o)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');o.unobserve(e.target)}})},{threshold:.15});r.forEach(e=>io.observe(e))}
+const links=[...d.querySelectorAll('.rail a')],secs=links.map(a=>{const h=a.getAttribute('href');return h&&h.startsWith('#')?d.getElementById(h.slice(1)):null}).filter(Boolean);
+if(secs.length){const upd=()=>{let cur=secs[0],y=innerHeight*.4;for(const s of secs)if(s.getBoundingClientRect().top<=y)cur=s;links.forEach(a=>{const id=a.getAttribute('href');if(id==='#'+cur.id)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})};addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
+})();
+</script></body></html>
