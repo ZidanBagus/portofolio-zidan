@@ -88,6 +88,17 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 .panel li{border:1px solid var(--line);border-radius:99px;padding:.45rem .8rem;font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
 .links{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.6rem}
 .fade-swap{transition:opacity .35s,transform .35s}.fade-swap.out{opacity:0;transform:translateY(12px)}
+.works{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;align-items:start}
+.work{border:1px solid var(--line);border-radius:24px;padding:.8rem;background:var(--card);transition:.35s var(--ease)}
+.work:hover{transform:translateY(-8px) rotate(-.4deg);border-color:var(--orange)}
+.work:nth-child(even):hover{transform:translateY(-8px) rotate(.4deg);border-color:var(--teal)}
+.work .frame{border-radius:16px;overflow:hidden;background:#000;aspect-ratio:9/16}
+.work iframe{width:100%;height:100%;border:0;display:block}
+.work .meta{padding:1rem .35rem .45rem}
+.work .meta small{font-family:"JetBrains Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);font-size:.66rem}
+.work h3{font-size:1.25rem;letter-spacing:-.02em;margin:.45rem 0 .35rem;line-height:1.15}
+.work p{color:var(--mut);margin:0;font-size:.92rem}
+.work p b{color:var(--ink)}
 .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
 .skill{border:1px solid var(--line);border-radius:24px;padding:2rem;background:var(--card);transition:.35s var(--ease);position:relative;overflow:hidden}
 .skill:before{content:attr(data-n);position:absolute;right:1.2rem;top:.6rem;font-family:"Instrument Serif",serif;font-style:italic;font-size:4.5rem;color:transparent;-webkit-text-stroke:1px var(--line)}
@@ -102,7 +113,7 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 .card small{display:block;font-family:"JetBrains Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
 .card strong{font-size:clamp(1.2rem,2.6vw,1.9rem);letter-spacing:-.02em}.arrow{font-size:2rem;transition:.3s}.card:hover .arrow{transform:translate(4px,-4px) rotate(8deg)}
 footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
-@media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
+@media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
 @media(max-width:560px){.stats,.contact-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}nav a.hide{display:none}.chip{display:none}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal,h1 .inner{opacity:1;transform:none;filter:none}#intro{display:none}}
 </style>
@@ -118,6 +129,7 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
   <a href="#tentang" data-nav="tentang">Tentang</a>
   <a href="#bukti" data-nav="bukti" class="hide">Bukti</a>
   <a href="#channel" data-nav="channel">Channel</a>
+  <a href="#karya" data-nav="karya">Karya</a>
   <a href="#keahlian" data-nav="keahlian" class="hide">Keahlian</a>
   <a href="#kontak" data-nav="kontak">Kontak</a>
   <button id="themeBtn" type="button" aria-label="Ganti mode terang gelap">Terang</button>
@@ -214,8 +226,30 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
     </div></div>
   </div>
 </section>
+<section id="karya" style="padding-top:0">
+  <div class="label reveal">04 / Karya pilihan</div>
+  <h2 class="reveal">Bukti karyanya,<br><em>putar langsung.</em></h2>
+  <div class="works">
+    <article class="work reveal">
+      <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/9EroiHpQWQg" title="BedahDalam 3D Ep 010 Kabel Bawah Laut" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="meta"><small>BedahDalam 3D · Ep 010</small><h3>Kabel Bawah Laut</h3><p><b>6.091 views</b> di Facebook</p></div>
+    </article>
+    <article class="work reveal">
+      <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/JTz4wMkhgkI" title="BedahDalam 3D Ep 009 Rem Lift" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="meta"><small>BedahDalam 3D · Ep 009</small><h3>Rem Lift</h3><p><b>5.604 views</b> di Facebook</p></div>
+    </article>
+    <article class="work reveal">
+      <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/ixSnLqLDDAI" title="BedahDalam 3D Ep 006 Peredam Gempa" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="meta"><small>BedahDalam 3D · Ep 006</small><h3>Peredam Gempa</h3><p><b>1.142 views</b> di YouTube</p></div>
+    </article>
+    <article class="work reveal">
+      <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/D3-7qh61TSc" title="Drawn Wrong Ep 1 Baarle" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="meta"><small>Drawn Wrong · Ep 1</small><h3>Baarle</h3><p><b>1.125 views</b> di YouTube · penonton terbesar AS</p></div>
+    </article>
+  </div>
+</section>
 <section id="keahlian" style="padding-top:0">
-  <div class="label reveal">04 / Keahlian</div>
+  <div class="label reveal">05 / Keahlian</div>
   <h2 class="reveal">Tiga fokus yang<br><em>saling menopang.</em></h2>
   <div class="skills">
     <article class="skill reveal" data-n="01"><div class="ico">3D</div><h3>Produksi Video Pendek 3D Explainer</h3><p>Konsep, naskah, animasi cutaway, narasi, dan QC untuk video edukasi vertikal dua channel.</p></article>
@@ -224,7 +258,7 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
   </div>
 </section>
 <section id="kontak" class="contact" style="padding-top:0">
-  <div class="label reveal">05 / Kontak &amp; kanal resmi</div>
+  <div class="label reveal">06 / Kontak &amp; kanal resmi</div>
   <h2 class="reveal">Lihat karyanya<br><em>langsung.</em></h2>
   <div class="contact-grid reveal">
     <a class="card" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener"><span><small>YouTube · Indonesia</small><strong>@bedahdalam3d</strong></span><span class="arrow">↗</span></a>
@@ -247,7 +281,7 @@ btn.onclick=()=>{const h=document.documentElement;const light=h.dataset.theme!==
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 const navIo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
-['tentang','bukti','channel','keahlian','kontak'].forEach(id=>navIo.observe(document.getElementById(id)));
+['tentang','bukti','channel','karya','keahlian','kontak'].forEach(id=>navIo.observe(document.getElementById(id)));
 const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const end=+e.target.dataset.count,t0=performance.now();
  (function tick(t){const p=reduced?1:Math.min(1,(t-t0)/1500),ease=1-Math.pow(1-p,3);e.target.textContent=Math.round(end*ease).toLocaleString('id-ID');if(p<1)requestAnimationFrame(tick)})(t0)}),{threshold:.5});
 document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
