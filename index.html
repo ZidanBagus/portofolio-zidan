@@ -19,15 +19,15 @@ a{color:inherit}.skip{position:fixed;left:1rem;top:-5rem;z-index:200;background:
 .intro-word .s{font-family:"Instrument Serif",serif;font-style:italic;color:#2ee6c8}.intro-word .b{font-weight:900}.intro-word .o{font-weight:900;color:transparent;-webkit-text-stroke:2px #f2eee3}
 .intro-sub{position:absolute;bottom:12vh;font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.35em;text-transform:uppercase;color:#8fa398;opacity:0;animation:fade .6s .7s forwards}
 @keyframes rise{to{opacity:1;transform:none;filter:none}}@keyframes fade{to{opacity:1}}
-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:2px;padding:6px;border:1px solid var(--line);border-radius:99px;background:var(--nav);backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.28);max-width:calc(100vw - 20px)}
+nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:2px;padding:6px;border:1px solid var(--line);border-radius:99px;background:var(--nav);backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.28);max-width:calc(100vw - 20px);overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
 nav a{text-decoration:none;font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:.55rem .8rem;border-radius:99px;color:var(--mut);white-space:nowrap;transition:.25s}
 nav a:hover,nav a.active{background:var(--ink);color:var(--bg)}
 nav button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:.5rem .75rem;font-family:"JetBrains Mono",monospace;font-size:.68rem;cursor:pointer}
 .logo{font-weight:900!important;color:var(--ink)!important;font-family:Archivo!important;font-size:.9rem!important}.logo i{color:var(--orange);font-style:normal}
-.hero{min-height:108svh;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:110px clamp(20px,5vw,72px) 0;overflow:hidden;background:radial-gradient(900px 600px at 82% 8%,rgba(46,230,200,.16),transparent 60%),radial-gradient(800px 600px at 8% 90%,rgba(255,106,61,.14),transparent 60%),linear-gradient(var(--bg),var(--bg2))}
+.hero{min-height:min(100svh,940px);position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(96px,12vh,140px) clamp(20px,5vw,72px) 0;overflow:hidden;background:radial-gradient(900px 600px at 82% 8%,rgba(46,230,200,.16),transparent 60%),radial-gradient(800px 600px at 8% 90%,rgba(255,106,61,.14),transparent 60%),linear-gradient(var(--bg),var(--bg2))}
 #contours{position:absolute;inset:-12% -5%;width:110%;height:124%;opacity:.55;pointer-events:none}
 .layer{position:absolute;pointer-events:none;will-change:transform}
-.orb{width:clamp(220px,34vw,520px);aspect-ratio:1;border-radius:50%;right:-6vw;top:9vh;background:conic-gradient(from 210deg,var(--orange) 0 32%,transparent 32% 38%,var(--teal) 38% 72%,transparent 72% 78%,var(--gold) 78% 100%);opacity:.9;mask:radial-gradient(circle,transparent 0 34%,#000 35% 68%,transparent 69%);-webkit-mask:radial-gradient(circle,transparent 0 34%,#000 35% 68%,transparent 69%);animation:spin 46s linear infinite}
+.orb{width:clamp(220px,34vw,520px);aspect-ratio:1;border-radius:50%;right:max(-6vw,-64px);top:clamp(72px,9vh,120px);background:conic-gradient(from 210deg,var(--orange) 0 32%,transparent 32% 38%,var(--teal) 38% 72%,transparent 72% 78%,var(--gold) 78% 100%);opacity:.9;mask:radial-gradient(circle,transparent 0 34%,#000 35% 68%,transparent 69%);-webkit-mask:radial-gradient(circle,transparent 0 34%,#000 35% 68%,transparent 69%);animation:spin 46s linear infinite}
 @keyframes spin{to{rotate:360deg}}
 .ring{width:clamp(160px,22vw,340px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;left:-7vw;top:22vh}
 .ring:before,.ring:after{content:"";position:absolute;inset:16%;border:1px dashed var(--line);border-radius:50%}.ring:after{inset:34%}
@@ -50,7 +50,7 @@ h1 .ital{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;
 .track span{font-size:clamp(1.6rem,4vw,3.2rem);font-weight:900;letter-spacing:-.03em;text-transform:uppercase;padding-right:.6em;white-space:nowrap}
 .track .o{color:transparent;-webkit-text-stroke:1.5px var(--ink)}.track .t{color:var(--teal)}.track .r{color:var(--orange)}
 @keyframes marq{to{transform:translateX(-50%)}}
-section{padding:clamp(80px,11vw,150px) clamp(20px,5vw,72px);position:relative}
+section{padding:clamp(64px,9vw,130px) clamp(20px,5vw,72px);position:relative}
 .label{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);display:flex;align-items:center;gap:1rem;margin-bottom:2.2rem}
 .label:before{content:"";width:44px;height:1px;background:var(--orange)}
 h2{font-size:clamp(2.6rem,7vw,6rem);line-height:.95;letter-spacing:-.04em;margin:0 0 2rem;font-weight:900}
@@ -113,8 +113,11 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 .card small{display:block;font-family:"JetBrains Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
 .card strong{font-size:clamp(1.2rem,2.6vw,1.9rem);letter-spacing:-.02em}.arrow{font-size:2rem;transition:.3s}.card:hover .arrow{transform:translate(4px,-4px) rotate(8deg)}
 footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
+@media(pointer:coarse){nav a{font-size:.8rem;padding:.72rem 1rem}nav button{font-size:.8rem;padding:.68rem .95rem}.btn{padding:1.05rem 1.55rem}}
+@media(max-width:1100px){.works{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
 @media(max-width:560px){.stats,.contact-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}nav a.hide{display:none}.chip{display:none}}
+@media(orientation:portrait) and (min-width:601px){.hero{min-height:min(94svh,880px);padding-top:clamp(92px,9vh,124px)}h1{font-size:clamp(4.5rem,15.5vw,10.5rem)}.orb{width:min(48vw,430px);right:2vw;top:8%}.ring{width:min(30vw,280px);left:-12vw;top:15%}.chip-a{right:8vw!important;top:33%!important}.chip-b{left:5vw!important;top:45%!important;bottom:auto!important}.chip-c{display:none}.scroll-hint{display:none}.hero-meta{font-size:.78rem}.lead{font-size:clamp(1.1rem,2.4vw,1.4rem)}.stage{min-height:0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal,h1 .inner{opacity:1;transform:none;filter:none}#intro{display:none}}
 </style>
 </head>
@@ -138,9 +141,9 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
   <canvas id="contours" data-parallax="0.12" aria-hidden="true"></canvas>
   <div class="layer orb" data-parallax="-0.18" aria-hidden="true"></div>
   <div class="layer ring" data-parallax="0.22" aria-hidden="true"></div>
-  <div class="chip" style="right:12vw;top:24vh" data-parallax="-0.3">Bedah <b>3D</b></div>
-  <div class="chip" style="left:6vw;bottom:34vh;animation-delay:-2s" data-parallax="0.28">Peta <b>Geografi</b></div>
-  <div class="chip" style="right:22vw;bottom:30vh;animation-delay:-3.5s" data-parallax="-0.22">Tayang <b>Harian</b></div>
+  <div class="chip chip-a" style="right:12vw;top:24vh" data-parallax="-0.3">Bedah <b>3D</b></div>
+  <div class="chip chip-b" style="left:6vw;bottom:34vh;animation-delay:-2s" data-parallax="0.28">Peta <b>Geografi</b></div>
+  <div class="chip chip-c" style="right:22vw;bottom:30vh;animation-delay:-3.5s" data-parallax="-0.22">Tayang <b>Harian</b></div>
   <div class="hero-meta"><span>Tegalan · Jawa Tengah · Indonesia</span><span><b>Cutaway</b> × Kontur</span><span>Finance &amp; Operasional · Kreator Video</span></div>
   <h1 aria-label="Zidan Bagus Setiawan">
     <span class="row"><span class="inner" style="--d:0">Zidan</span></span>
