@@ -88,7 +88,7 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 .panel li{border:1px solid var(--line);border-radius:99px;padding:.45rem .8rem;font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
 .links{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.6rem}
 .fade-swap{transition:opacity .35s,transform .35s}.fade-swap.out{opacity:0;transform:translateY(12px)}
-.works{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;align-items:start}
+.works{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;align-items:start}
 .work{border:1px solid var(--line);border-radius:24px;padding:.8rem;background:var(--card);transition:.35s var(--ease)}
 .work:hover{transform:translateY(-8px) rotate(-.4deg);border-color:var(--orange)}
 .work:nth-child(even):hover{transform:translateY(-8px) rotate(.4deg);border-color:var(--teal)}
@@ -114,7 +114,7 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 .card strong{font-size:clamp(1.2rem,2.6vw,1.9rem);letter-spacing:-.02em}.arrow{font-size:2rem;transition:.3s}.card:hover .arrow{transform:translate(4px,-4px) rotate(8deg)}
 footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
 @media(pointer:coarse){nav a{font-size:.8rem;padding:.72rem 1rem}nav button{font-size:.8rem;padding:.68rem .95rem}.btn{padding:1.05rem 1.55rem}}
-@media(max-width:1100px){.works{grid-template-columns:1fr 1fr}}
+@media(max-width:1100px){.works{grid-template-columns:1fr 1fr}.work:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - .5rem)}}
 @media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
 @media(max-width:560px){.stats,.contact-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}nav a.hide{display:none}.chip{display:none}}
 @media(orientation:portrait) and (min-width:601px){.hero{min-height:min(94svh,880px);padding-top:clamp(92px,9vh,124px)}h1{font-size:clamp(4.5rem,15.5vw,10.5rem)}.orb{width:min(48vw,430px);right:2vw;top:8%}.ring{width:min(30vw,280px);left:-12vw;top:15%}.chip-a{right:8vw!important;top:33%!important}.chip-b{left:5vw!important;top:45%!important;bottom:auto!important}.chip-c{display:none}.scroll-hint{display:none}.hero-meta{font-size:.78rem}.lead{font-size:clamp(1.1rem,2.4vw,1.4rem)}.stage{min-height:0}}
@@ -236,6 +236,10 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
     <article class="work reveal">
       <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/9EroiHpQWQg" title="BedahDalam 3D Ep 010 Kabel Bawah Laut" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       <div class="meta"><small>BedahDalam 3D · Ep 010</small><h3>Kabel Bawah Laut</h3><p><b>6.091 views</b> di Facebook</p></div>
+    </article>
+    <article class="work reveal">
+      <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/p2Sg5GI9t2E" title="BedahDalam 3D Ep 011 Banjir" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+      <div class="meta"><small>BedahDalam 3D · Ep 011</small><h3>Banjir</h3><p><b>5.736 views</b> di Facebook</p></div>
     </article>
     <article class="work reveal">
       <div class="frame"><iframe src="https://www.youtube-nocookie.com/embed/JTz4wMkhgkI" title="BedahDalam 3D Ep 009 Rem Lift" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
