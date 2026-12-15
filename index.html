@@ -4,6 +4,7 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Zidan Bagus Setiawan — BedahDalam 3D · Drawn Wrong</title>
 <meta name="description" content="Portofolio Zidan Bagus Setiawan, Tegalan Jawa Tengah. Staf Finance & Operasional PT. Bayungraya Lalan Agency dan kreator video edukasi pendek BedahDalam 3D serta Drawn Wrong.">
+<meta property="og:image" content="foto-zidan.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -57,7 +58,17 @@ h2{font-size:clamp(2.6rem,7vw,6rem);line-height:.95;letter-spacing:-.04em;margin
 h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--teal)}
 .reveal{opacity:0;transform:translateY(46px);filter:blur(10px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
 .reveal.in{opacity:1;transform:none;filter:none}
-.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem)}
+.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem);align-items:start}
+.about-side{display:flex;flex-direction:column;gap:1.8rem;min-width:0}
+.portrait{position:relative;margin:0}
+.portrait:before{content:"";position:absolute;inset:16px -14px -14px 16px;border:1px solid var(--teal);border-radius:28px;opacity:.65}
+.portrait:after{content:"";position:absolute;inset:-14px 16px 16px -14px;border:1px dashed var(--orange);border-radius:28px;opacity:.45}
+.portrait img{position:relative;z-index:1;display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:28px;border:1px solid var(--line);box-shadow:0 30px 70px rgba(0,0,0,.35);transition:transform .6s var(--ease)}
+.portrait:hover img{transform:translate(-6px,-6px) rotate(-.6deg)}
+.portrait figcaption{position:absolute;z-index:2;left:1rem;bottom:1rem;max-width:calc(100% - 2rem);padding:.55rem .9rem;border:1px solid var(--line);border-radius:99px;background:var(--nav);backdrop-filter:blur(10px);font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.portrait figcaption b{color:var(--orange)}
+.portrait .badge{position:absolute;z-index:2;top:1rem;right:1rem;padding:.5rem .8rem;border:1px solid var(--line);border-radius:99px;background:var(--nav);backdrop-filter:blur(10px);font-family:"JetBrains Mono",monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;animation:float 5s ease-in-out infinite alternate}
+.portrait .badge b{color:var(--teal)}
 .dossier{border-top:1px solid var(--line);margin:0}
 .dossier div{display:flex;justify-content:space-between;gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
 .dossier dt{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
@@ -115,7 +126,7 @@ h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;col
 footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
 @media(pointer:coarse){nav a{font-size:.8rem;padding:.72rem 1rem}nav button{font-size:.8rem;padding:.68rem .95rem}.btn{padding:1.05rem 1.55rem}}
 @media(max-width:1100px){.works{grid-template-columns:1fr 1fr}}
-@media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
+@media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.portrait{max-width:520px}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
 @media(max-width:560px){.stats,.contact-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}nav a.hide{display:none}.chip{display:none}}
 @media(orientation:portrait) and (min-width:601px){.hero{min-height:min(94svh,880px);padding-top:clamp(92px,9vh,124px)}h1{font-size:clamp(4.5rem,15.5vw,10.5rem)}.orb{width:min(48vw,430px);right:2vw;top:8%}.ring{width:min(30vw,280px);left:-12vw;top:15%}.chip-a{right:8vw!important;top:33%!important}.chip-b{left:5vw!important;top:45%!important;bottom:auto!important}.chip-c{display:none}.scroll-hint{display:none}.hero-meta{font-size:.78rem}.lead{font-size:clamp(1.1rem,2.4vw,1.4rem)}.stage{min-height:0}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal,h1 .inner{opacity:1;transform:none;filter:none}#intro{display:none}}
@@ -160,13 +171,20 @@ footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);displa
 <section id="tentang">
   <div class="label reveal">01 / Tentang</div>
   <div class="about-grid">
-    <dl class="dossier reveal">
-      <div><dt>Domisili</dt><dd>Tegalan, Jawa Tengah</dd></div>
-      <div><dt>Pekerjaan</dt><dd>Staf Finance &amp; Operasional</dd></div>
-      <div><dt>Instansi</dt><dd>PT. Bayungraya Lalan Agency</dd></div>
-      <div><dt>Bidang</dt><dd>Agensi kapal · Palembang</dd></div>
-      <div><dt>Channel</dt><dd>BedahDalam 3D · Drawn Wrong</dd></div>
-    </dl>
+    <div class="about-side reveal">
+      <figure class="portrait">
+        <img src="foto-zidan.svg" width="720" height="900" loading="lazy" decoding="async" alt="Foto potret Zidan Bagus Setiawan mengenakan kaus hitam dan kacamata bening di cahaya sore">
+        <span class="badge">Bedah <b>3D</b> · Peta</span>
+        <figcaption><b>Zidan</b> · Tegalan, Jawa Tengah</figcaption>
+      </figure>
+      <dl class="dossier">
+        <div><dt>Domisili</dt><dd>Tegalan, Jawa Tengah</dd></div>
+        <div><dt>Pekerjaan</dt><dd>Staf Finance &amp; Operasional</dd></div>
+        <div><dt>Instansi</dt><dd>PT. Bayungraya Lalan Agency</dd></div>
+        <div><dt>Bidang</dt><dd>Agensi kapal · Palembang</dd></div>
+        <div><dt>Channel</dt><dd>BedahDalam 3D · Drawn Wrong</dd></div>
+      </dl>
+    </div>
     <div class="reveal">
       <p class="big-text">Dua cara melihat dunia: <em>membelah benda</em> untuk tahu cara kerjanya, dan <em>membaca peta</em> untuk tahu kenapa batasnya aneh.</p>
       <div class="cols">
