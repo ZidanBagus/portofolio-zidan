@@ -1,533 +1,111 @@
-<!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<!doctype html>
+<html lang="id">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Zidan Bagus Setiawan — BedahDalam 3D · Drawn Wrong</title>
-<meta name="description" content="Portofolio Zidan Bagus Setiawan dari Tegalan, Jawa Tengah: Staf Finance &amp; Operasional PT. Bayungraya Lalan Agency, kreator BedahDalam 3D dan Drawn Wrong — video edukasi pendek yang membedah benda dan membaca peta dunia.">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="id_ID">
-<meta property="og:site_name" content="Portofolio Zidan Bagus Setiawan">
-<meta property="og:title" content="Zidan Bagus Setiawan — BedahDalam 3D · Drawn Wrong">
-<meta property="og:description" content="Membelah benda lewat animasi 3D, membaca dunia lewat peta yang tampak salah. Karya pilihan BedahDalam 3D dan Drawn Wrong, bisa diputar langsung.">
+<meta name="portfolio-release" content="V3">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zidan Bagus Setiawan — BedahDalam 3D &amp; Drawn Wrong</title>
+<meta name="description" content="Portofolio Zidan Bagus Setiawan. Jelajahi animasi 3D BedahDalam, peta Drawn Wrong, proses kreatif, serta pengalaman di keuangan dan operasional agensi kapal.">
+<meta name="theme-color" content="#03100f">
+<link rel="canonical" href="https://zidanbagus.github.io/portofolio-zidan/">
+<meta property="og:title" content="Zidan Bagus Setiawan — Cutaway × Kontur">
+<meta property="og:type" content="website"><meta property="og:locale" content="id_ID">
+<meta property="og:description" content="Dari kabel bawah laut ke peta perbatasan. Dua cara melihat dunia bersama Zidan.">
 <meta property="og:url" content="https://zidanbagus.github.io/portofolio-zidan/">
-<meta property="og:image" content="https://zidanbagus.github.io/portofolio-zidan/og-frame.svg">
-<meta property="og:image:alt" content="Frame video BedahDalam 3D: kabel bawah laut dibelah lapis demi lapis">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://zidanbagus.github.io/portofolio-zidan/og-frame.svg">
-<meta name="twitter:title" content="Zidan Bagus Setiawan — BedahDalam 3D · Drawn Wrong">
-<meta name="twitter:description" content="Membelah benda lewat animasi 3D, membaca dunia lewat peta yang tampak salah. Karya pilihan BedahDalam 3D dan Drawn Wrong, bisa diputar langsung.">
-<meta name="theme-color" content="#07100d">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,600;0,800;0,900;1,800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#07100d;--bg2:#0b1713;--ink:#f2eee3;--mut:#a9b3a6;--line:rgba(242,238,227,.14);--teal:#2ee6c8;--orange:#ff6a3d;--gold:#e8b34b;--card:rgba(255,255,255,.045);--nav:rgba(7,16,13,.72);--ease:cubic-bezier(.16,1,.3,1)}
-[data-theme=light]{--bg:#f1ecdf;--bg2:#e8e0cd;--ink:#101613;--mut:#556158;--line:rgba(16,22,19,.16);--teal:#087f6d;--orange:#d94f24;--gold:#96690f;--card:rgba(16,22,19,.05);--nav:rgba(241,236,223,.78)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Archivo,system-ui,sans-serif;overflow-x:hidden;transition:background .4s,color .4s}
-::selection{background:var(--orange);color:#fff}:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
-a{color:inherit}.skip{position:fixed;left:1rem;top:-5rem;z-index:200;background:var(--ink);color:var(--bg);padding:.7rem 1rem;border-radius:99px;transition:top .2s}.skip:focus{top:1rem}
-#intro{position:fixed;inset:0;z-index:150;background:#050b09;color:#f2eee3;display:grid;place-items:center;cursor:pointer;transition:transform .8s var(--ease),opacity .6s}
-#intro.done{transform:translateY(-100%);pointer-events:none}
-.intro-word{display:flex;align-items:baseline;font-size:clamp(3.4rem,13vw,10rem);line-height:.9;letter-spacing:-.04em}
-.intro-word span{display:inline-block;opacity:0;transform:translateY(60px) rotate(4deg);filter:blur(12px);animation:rise .7s var(--ease) forwards;animation-delay:calc(var(--i)*90ms)}
-.intro-word .s{font-family:"Instrument Serif",serif;font-style:italic;color:#2ee6c8}.intro-word .b{font-weight:900}.intro-word .o{font-weight:900;color:transparent;-webkit-text-stroke:2px #f2eee3}
-.intro-sub{position:absolute;bottom:12vh;font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.35em;text-transform:uppercase;color:#8fa398;opacity:0;animation:fade .6s .7s forwards}
-@keyframes rise{to{opacity:1;transform:none;filter:none}}@keyframes fade{to{opacity:1}}
-nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:100;display:flex;align-items:center;gap:2px;padding:6px;border:1px solid var(--line);border-radius:99px;background:var(--nav);backdrop-filter:blur(16px);box-shadow:0 18px 50px rgba(0,0,0,.28);max-width:calc(100vw - 20px);overflow-x:auto;scrollbar-width:none}nav::-webkit-scrollbar{display:none}
-nav a{text-decoration:none;font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;padding:.55rem .8rem;border-radius:99px;color:var(--mut);white-space:nowrap;transition:.25s}
-nav a:hover,nav a.active{background:var(--ink);color:var(--bg)}
-nav button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:.5rem .75rem;font-family:"JetBrains Mono",monospace;font-size:.68rem;cursor:pointer}
-.logo{font-weight:900!important;color:var(--ink)!important;font-family:Archivo!important;font-size:.9rem!important}.logo i{color:var(--orange);font-style:normal}
-.hero{min-height:min(100svh,940px);position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(96px,12vh,140px) clamp(20px,5vw,72px) 0;overflow:hidden;background:radial-gradient(900px 600px at 82% 8%,rgba(46,230,200,.16),transparent 60%),radial-gradient(800px 600px at 8% 90%,rgba(255,106,61,.14),transparent 60%),linear-gradient(var(--bg),var(--bg2))}
-#contours{position:absolute;inset:-12% -5%;width:110%;height:124%;opacity:.55;pointer-events:none}
-.layer{position:absolute;pointer-events:none;will-change:transform}
-.orb{width:clamp(220px,34vw,520px);aspect-ratio:1;border-radius:50%;right:max(-6vw,-64px);top:clamp(72px,9vh,120px);background:conic-gradient(from 210deg,var(--orange) 0 32%,transparent 32% 38%,var(--teal) 38% 72%,transparent 72% 78%,var(--gold) 78% 100%);opacity:.9;mask:radial-gradient(circle,transparent 0 34%,#000 35% 68%,transparent 69%);-webkit-mask:radial-gradient(circle,transparent 0 34%,#000 35% 68%,transparent 69%);animation:spin 46s linear infinite}
-@keyframes spin{to{rotate:360deg}}
-.ring{width:clamp(160px,22vw,340px);aspect-ratio:1;border:1px solid var(--line);border-radius:50%;left:-7vw;top:22vh}
-.ring:before,.ring:after{content:"";position:absolute;inset:16%;border:1px dashed var(--line);border-radius:50%}.ring:after{inset:34%}
-.chip{position:absolute;padding:.55rem .8rem;border:1px solid var(--line);border-radius:99px;background:var(--nav);backdrop-filter:blur(10px);font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;animation:float 5s ease-in-out infinite alternate;z-index:3}
-.chip b{color:var(--teal)}@keyframes float{from{transform:translateY(-6px) rotate(-1deg)}to{transform:translateY(10px) rotate(1.5deg)}}
-.hero-meta{position:relative;z-index:4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:2vh}
-.hero-meta b{color:var(--teal)}
-h1{position:relative;z-index:4;margin:0;font-size:clamp(4.2rem,14.5vw,13.5rem);line-height:.82;letter-spacing:-.055em;font-weight:900;text-transform:uppercase}
-h1 .row{display:block;overflow:hidden}h1 .inner{display:block;transform:translateY(110%);animation:up 1s var(--ease) forwards;animation-delay:calc(1.05s + var(--d)*.14s)}
-@keyframes up{to{transform:none}}h1 .outline{color:transparent;-webkit-text-stroke:2px var(--ink)}
-h1 .ital{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:-.02em;color:var(--orange)}
-.hero-bottom{position:relative;z-index:4;display:grid;grid-template-columns:1.15fr auto .75fr;gap:2rem;align-items:end;padding:4vh 0 5vh}
-.lead{font-size:clamp(1.05rem,2vw,1.45rem);line-height:1.55;color:var(--mut);max-width:42ch;margin:0}.lead strong{color:var(--ink)}
-.cta{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:flex-end}
-.btn{display:inline-flex;gap:.5rem;align-items:center;text-decoration:none;font-weight:800;padding:1rem 1.35rem;border-radius:99px;border:1px solid var(--ink);transition:.3s var(--ease)}
-.btn.fill{background:var(--ink);color:var(--bg)}.btn:hover{transform:translateY(-3px);background:var(--orange);border-color:var(--orange);color:#fff}
-.scroll-hint{position:absolute;right:clamp(20px,5vw,72px);bottom:24vh;writing-mode:vertical-rl;font-family:"JetBrains Mono",monospace;font-size:.65rem;letter-spacing:.35em;text-transform:uppercase;color:var(--mut);z-index:4}
-.marquee{border-block:1px solid var(--line);overflow:hidden;padding:1rem 0;background:var(--bg)}
-.track{display:flex;width:max-content;animation:marq 26s linear infinite}
-.track span{font-size:clamp(1.6rem,4vw,3.2rem);font-weight:900;letter-spacing:-.03em;text-transform:uppercase;padding-right:.6em;white-space:nowrap}
-.track .o{color:transparent;-webkit-text-stroke:1.5px var(--ink)}.track .t{color:var(--teal)}.track .r{color:var(--orange)}
-@keyframes marq{to{transform:translateX(-50%)}}
-section{padding:clamp(64px,9vw,130px) clamp(20px,5vw,72px);position:relative}
-.label{font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mut);display:flex;align-items:center;gap:1rem;margin-bottom:2.2rem}
-.label:before{content:"";width:44px;height:1px;background:var(--orange)}
-h2{font-size:clamp(2.6rem,7vw,6rem);line-height:.95;letter-spacing:-.04em;margin:0 0 2rem;font-weight:900}
-h2 em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;color:var(--teal)}
-.reveal{opacity:0;transform:translateY(46px);filter:blur(10px);transition:opacity .9s var(--ease),transform .9s var(--ease),filter .9s var(--ease)}
-.reveal.in{opacity:1;transform:none;filter:none}
-.about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(2rem,6vw,6rem)}
-.dossier{border-top:1px solid var(--line);margin:0}
-.dossier div{display:flex;justify-content:space-between;gap:1rem;padding:1.05rem 0;border-bottom:1px solid var(--line)}
-.dossier dt{font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:var(--mut)}
-.dossier dd{margin:0;font-weight:700;text-align:right}
-.big-text{font-family:"Instrument Serif",serif;font-size:clamp(1.8rem,3.6vw,3.1rem);line-height:1.22;margin:0 0 1.6rem}.big-text em{color:var(--orange)}
-.cols{columns:2;column-gap:2.5rem;color:var(--mut);line-height:1.75}.cols p{margin:0 0 1rem;break-inside:avoid}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);border-block:1px solid var(--line)}
-.stat{padding:2.4rem 1.4rem;border-right:1px solid var(--line);transition:background .3s}.stat:last-child{border-right:0}.stat:hover{background:var(--card)}
-.num{font-size:clamp(2.8rem,6vw,5.4rem);font-weight:900;letter-spacing:-.05em;line-height:1}.num small{color:var(--orange)}
-.stat p{color:var(--mut);margin:.7rem 0 0;line-height:1.5}
-.stat .tag{font-family:"JetBrains Mono",monospace;font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:var(--teal)}
-.switch{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:5px;gap:4px;margin-bottom:1.6rem;background:var(--card)}
-.switch button{border:0;background:transparent;color:var(--mut);padding:.75rem 1.2rem;border-radius:99px;font:800 .85rem Archivo;cursor:pointer;transition:.3s}
-.switch button.on{background:var(--ink);color:var(--bg)}
-.stage{border:1px solid var(--line);border-radius:28px;overflow:hidden;display:grid;grid-template-columns:1.05fr .95fr;min-height:560px;background:var(--bg2)}
-.visual{position:relative;overflow:hidden;min-height:420px;background:radial-gradient(600px 420px at 50% 45%,rgba(255,106,61,.22),transparent 65%)}
-.visual svg{position:absolute;inset:0;width:100%;height:100%}
-#cutGroup,#mapGroup{transition:opacity .7s var(--ease),transform .9s var(--ease);transform-origin:50% 50%}
-.stage[data-mode=map] #cutGroup{opacity:0;transform:scale(.82) rotate(-4deg)}
-.stage[data-mode=cut] #mapGroup{opacity:0;transform:scale(1.14)}
-.slice{transition:transform .8s var(--ease)}.stage:hover .s1{transform:translate(-26px,-14px)}.stage:hover .s3{transform:translate(34px,20px)}
-.pin{animation:pulse 2.2s ease-in-out infinite;transform-origin:center}@keyframes pulse{50%{transform:scale(1.25);opacity:.65}}
-.panel{padding:clamp(1.8rem,4vw,3.4rem);display:flex;flex-direction:column;justify-content:center}
-.panel .kicker{font-family:"JetBrains Mono",monospace;letter-spacing:.3em;text-transform:uppercase;font-size:.68rem;color:var(--orange)}
-.panel h3{font-size:clamp(2.4rem,5vw,4.6rem);line-height:.95;letter-spacing:-.04em;margin:.8rem 0 1rem}
-.panel p{color:var(--mut);line-height:1.75;font-size:1.05rem;max-width:46ch}
-.panel ul{list-style:none;padding:0;margin:1.2rem 0;display:flex;gap:.5rem;flex-wrap:wrap}
-.panel li{border:1px solid var(--line);border-radius:99px;padding:.45rem .8rem;font-family:"JetBrains Mono",monospace;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase}
-.links{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:.6rem}
-.fade-swap{transition:opacity .35s,transform .35s}.fade-swap.out{opacity:0;transform:translateY(12px)}
-.work-filter{display:inline-flex;border:1px solid var(--line);border-radius:99px;padding:5px;gap:4px;margin-bottom:1.6rem;background:var(--card);flex-wrap:wrap;max-width:100%}
-.work-filter button{border:0;background:transparent;color:var(--mut);padding:.75rem 1.2rem;border-radius:99px;font:800 .85rem Archivo;cursor:pointer;transition:.3s;white-space:nowrap}
-.work-filter button:hover{color:var(--ink)}
-.work-filter button.on{background:var(--ink);color:var(--bg)}
-.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.works{display:grid;grid-template-columns:repeat(5,1fr);gap:1rem;align-items:start}
-.works[data-filter=bedah]{grid-template-columns:repeat(4,1fr)}
-.works[data-filter=drawn]{grid-template-columns:minmax(260px,420px);justify-content:center}
-.work.is-hidden{display:none}
-.work.filter-out{opacity:0;transform:translateY(14px) scale(.98)}
-.work{border:1px solid var(--line);border-radius:24px;padding:.8rem;background:var(--card);transition:.35s var(--ease)}
-.work:hover{transform:translateY(-8px) rotate(-.4deg);border-color:var(--orange)}
-.work:nth-child(even):hover{transform:translateY(-8px) rotate(.4deg);border-color:var(--teal)}
-.work .frame{border-radius:16px;overflow:hidden;background:#000;aspect-ratio:9/16}
-.work iframe{width:100%;height:100%;border:0;display:block}
-.play{position:relative;display:block;width:100%;height:100%;border:0;padding:0;cursor:pointer;background:#000}
-.play img{width:100%;height:100%;object-fit:cover;display:block;opacity:.92;transition:.35s var(--ease)}
-.play:hover img{opacity:1;transform:scale(1.04)}
-.play-ico{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:64px;height:64px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:1.4rem;padding-left:4px;box-shadow:0 14px 36px rgba(0,0,0,.45);transition:.3s var(--ease)}
-.play:hover .play-ico{transform:translate(-50%,-50%) scale(1.12)}
-.play-txt{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:rgba(5,11,9,.78);color:#f2eee3;font-family:"JetBrains Mono",monospace;font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;padding:.45rem .8rem;border-radius:99px;white-space:nowrap}
-.cut{position:relative;width:clamp(240px,24vw,320px);aspect-ratio:640/403;margin:0;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px rgba(0,0,0,.4);--p:50%;flex:none}
-.cut img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.cut .dalam{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
-.cut .garis{position:absolute;top:0;bottom:0;left:var(--p);width:2px;background:var(--orange);transform:translateX(-1px);pointer-events:none}
-.cut .garis:after{content:"↔";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:38px;height:38px;border-radius:50%;background:var(--orange);color:#fff;display:grid;place-items:center;font-size:1rem}
-.cut input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0}
-.cut figcaption{position:absolute;left:0;right:0;bottom:0;padding:.55rem .7rem;background:linear-gradient(transparent,rgba(5,11,9,.85));color:#f2eee3;font-family:"JetBrains Mono",monospace;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;pointer-events:none}
-.hero-cut{display:flex;flex-direction:column;align-items:center;gap:.6rem}
-.hero-cut p{margin:0;font-family:"JetBrains Mono",monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);text-align:center}
-.work .meta{padding:1rem .35rem .45rem}
-.work .meta small{font-family:"JetBrains Mono",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--mut);font-size:.66rem}
-.work h3{font-size:1.25rem;letter-spacing:-.02em;margin:.45rem 0 .35rem;line-height:1.15}
-.work p{color:var(--mut);margin:0;font-size:.92rem}
-.work p b{color:var(--ink)}
-.work .case{margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);line-height:1.6;font-size:.88rem}
-.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
-.skill{border:1px solid var(--line);border-radius:24px;padding:2rem;background:var(--card);transition:.35s var(--ease);position:relative;overflow:hidden}
-.skill:before{content:attr(data-n);position:absolute;right:1.2rem;top:.6rem;font-family:"Instrument Serif",serif;font-style:italic;font-size:4.5rem;color:transparent;-webkit-text-stroke:1px var(--line)}
-.skill:hover{transform:translateY(-8px) rotate(-.5deg);border-color:var(--teal)}
-.skill h3{font-size:1.55rem;letter-spacing:-.02em;margin:2.6rem 0 .7rem}.skill p{color:var(--mut);line-height:1.7;margin:0}
-.skill .ico{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--orange);color:#fff;font-weight:900;font-size:1.2rem}
-.skill:nth-child(2) .ico{background:var(--teal);color:#04231d}.skill:nth-child(3) .ico{background:var(--gold);color:#2a1c00}
-.contact h2{font-size:clamp(3rem,9vw,8.5rem)}
-.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2.5rem}
-.contact a.card{border:1px solid var(--line);border-radius:22px;padding:1.6rem;text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:var(--card);transition:.35s var(--ease)}
-.contact a.card:hover{transform:translateY(-5px);background:var(--ink);color:var(--bg)}
-.card small{display:block;font-family:"JetBrains Mono",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--mut);margin-bottom:.4rem}
-.card strong{font-size:clamp(1.2rem,2.6vw,1.9rem);letter-spacing:-.02em}.arrow{font-size:2rem;transition:.3s}.card:hover .arrow{transform:translate(4px,-4px) rotate(8deg)}
-footer{padding:2rem clamp(20px,5vw,72px);border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
-/* Robot pemandu */
-#robotWrap{position:fixed;right:16px;bottom:16px;z-index:120;display:flex;flex-direction:column;align-items:flex-end;gap:10px}
-#robotHint{background:var(--ink);color:var(--bg);font-family:"JetBrains Mono",monospace;font-size:.66rem;letter-spacing:.08em;text-transform:uppercase;padding:.5rem .75rem;border-radius:99px;box-shadow:0 12px 34px rgba(0,0,0,.3);animation:float 4s ease-in-out infinite alternate}
-#robotBtn{width:76px;height:76px;border-radius:50%;border:1px solid var(--line);background:var(--nav);backdrop-filter:blur(14px);cursor:pointer;padding:6px;box-shadow:0 18px 44px rgba(0,0,0,.35);transition:transform .3s var(--ease)}
-#robotBtn:hover{transform:translateY(-4px) rotate(-2deg)}
-#robotBtn svg{width:100%;height:100%;display:block}
-.robot-eye{transform-origin:center;transform-box:fill-box;animation:blink 4.6s infinite}
-@keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.08)}}
-.robot-pupil{transition:transform .18s ease-out}
-#robotMouth{transform-origin:center;transform-box:fill-box;transition:transform .12s}
-#robotBtn.talking #robotMouth{animation:talk .28s ease-in-out infinite alternate}
-@keyframes talk{from{transform:scaleY(.35)}to{transform:scaleY(1.5)}}
-#robotPanel{width:min(370px,calc(100vw - 32px));max-height:min(560px,calc(100svh - 130px));display:none;flex-direction:column;border:1px solid var(--line);border-radius:24px;background:var(--nav);backdrop-filter:blur(20px);box-shadow:0 28px 70px rgba(0,0,0,.42);overflow:hidden}
-#robotPanel.open{display:flex}
-.robot-head{display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding:.85rem 1rem;border-bottom:1px solid var(--line)}
-.robot-head strong{font-size:.95rem;letter-spacing:-.01em}
-.robot-head small{display:block;color:var(--mut);font-family:"JetBrains Mono",monospace;font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;margin-top:.15rem}
-.robot-tools{display:flex;gap:.4rem}
-.robot-tools button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:.42rem .7rem;font-family:"JetBrains Mono",monospace;font-size:.64rem;cursor:pointer;white-space:nowrap}
-.robot-tools button:hover{background:var(--ink);color:var(--bg)}
-#robotLog{padding:1rem;overflow-y:auto;display:flex;flex-direction:column;gap:.6rem;min-height:120px}
-.msg{max-width:88%;padding:.7rem .9rem;border-radius:16px;line-height:1.55;font-size:.92rem}
-.msg.bot{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:4px;align-self:flex-start}
-.msg.user{background:var(--orange);color:#fff;border-bottom-right-radius:4px;align-self:flex-end}
-#robotQuick{display:flex;flex-wrap:wrap;gap:.4rem;padding:0 1rem .8rem}
-#robotQuick button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:99px;padding:.45rem .75rem;font:600 .78rem Archivo;cursor:pointer;transition:.25s}
-#robotQuick button:hover{border-color:var(--teal);color:var(--teal);transform:translateY(-2px)}
-#robotForm{display:flex;gap:.5rem;padding:.8rem;border-top:1px solid var(--line)}
-#robotInput{flex:1;min-width:0;border:1px solid var(--line);border-radius:99px;background:var(--card);color:var(--ink);padding:.7rem 1rem;font:400 .92rem Archivo}
-#robotInput::placeholder{color:var(--mut)}
-#robotForm button{border:0;border-radius:99px;background:var(--ink);color:var(--bg);font:800 .85rem Archivo;padding:.7rem 1.1rem;cursor:pointer}
-#robotForm button:hover{background:var(--orange);color:#fff}
-@media(max-width:560px){#robotBtn{width:64px;height:64px}#robotHint{display:none}}
-@media(pointer:coarse){nav a{font-size:.8rem;padding:.72rem 1rem}nav button{font-size:.8rem;padding:.68rem .95rem}.btn{padding:1.05rem 1.55rem}}
-@media(max-width:1100px){.works,.works[data-filter=bedah]{grid-template-columns:1fr 1fr}.works[data-filter=drawn]{grid-template-columns:minmax(0,420px)}.work:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - .5rem)}.works[data-filter=drawn] .work:last-child{grid-column:auto;width:auto}}
-@media(max-width:900px){.hero-bottom,.about-grid,.stage{grid-template-columns:1fr}.hero-cut{align-items:flex-start}.cut{width:min(86vw,340px)}.cta{justify-content:flex-start}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(2){border-right:0}.skills{grid-template-columns:1fr}.works{grid-template-columns:1fr 1fr}.cols{columns:1}.scroll-hint{display:none}nav a:not(.logo){padding:.5rem .55rem;font-size:.6rem}}
-@media(max-width:560px){.stats,.contact-grid{grid-template-columns:1fr}.stat{border-right:0;border-bottom:1px solid var(--line)}nav a.hide{display:none}.chip{display:none}}
-@media(orientation:portrait) and (min-width:601px){.hero{min-height:min(94svh,880px);padding-top:clamp(92px,9vh,124px)}h1{font-size:clamp(4.5rem,15.5vw,10.5rem)}.orb{width:min(48vw,430px);right:2vw;top:8%}.ring{width:min(30vw,280px);left:-12vw;top:15%}.chip-a{right:8vw!important;top:33%!important}.chip-b{left:5vw!important;top:45%!important;bottom:auto!important}.chip-c{display:none}.scroll-hint{display:none}.hero-meta{font-size:.78rem}.lead{font-size:clamp(1.1rem,2.4vw,1.4rem)}.stage{min-height:0}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal,h1 .inner{opacity:1;transform:none;filter:none}#intro{display:none}}
-</style>
+<meta property="og:image" content="https://zidanbagus.github.io/portofolio-zidan/assets/share.jpg">
+<meta property="og:image:alt" content="Ilustrasi lapisan kabel bawah laut"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2303100f'/%3E%3Ctext x='4' y='26' font-family='sans-serif' font-weight='900' font-size='26' fill='white'%3EZ%3C/text%3E%3Ccircle cx='26' cy='24' r='3' fill='coral'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/I.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/450.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Zidan Bagus Setiawan","jobTitle":"Staf Finance & Operasional","url":"https://zidanbagus.github.io/portofolio-zidan/","worksFor":{"@type":"Organization","name":"PT. Bayungraya Lalan Agency"}}</script>
+<script src="app.js" defer></script>
 </head>
 <body>
-<a class="skip" href="#tentang">Lewati ke konten</a>
-<div id="intro" role="button" tabindex="0" aria-label="Lewati intro">
-  <div class="intro-word" aria-hidden="true"><span class="s" style="--i:0">Z</span><span class="b" style="--i:1">i</span><span class="o" style="--i:2">d</span><span class="b" style="--i:3">a</span><span class="s" style="--i:4">n</span><span class="b" style="--i:5">.</span></div>
-  <div class="intro-sub">Cutaway × Kontur — ketuk untuk masuk</div>
+<a class="skip" href="#utama">Lewati navigasi</a>
+<header><nav aria-label="Utama" class="wrap"><a href="#atas" class="logo" aria-label="Z. Beranda Zidan">Z<span>.</span></a><span class="brand mono">Cutaway × Kontur</span>
+<a href="#karya">Karya</a><a href="#proses">Proses</a><a href="#profil">Profil</a><a href="#kontak">Kontak</a>
+<button class="js theme" aria-label="Ganti tema" aria-pressed="false"><span></span></button>
+<button class="js menu" aria-label="Buka menu" aria-haspopup="dialog"><i></i><i></i></button></nav></header>
+<main id="utama">
+<section id="atas" class="wrap hero" aria-label="Perkenalan">
+<div class="intro">
+<p class="mono mint">Finance &amp; Operasional &nbsp;/&nbsp; Kreator video</p>
+<h1><strong>Zidan <span>Bagus</span></strong> <em>Setiawan</em></h1>
+<p class="lead">Saya membedah benda lewat animasi 3D dan menelusuri batas wilayah yang tampak janggal.</p>
+<div class="actions"><a href="#karya" class="pill"><i class="play"></i>Tonton karya</a><a href="#profil" class="under">Profil saya</a></div>
 </div>
-<nav aria-label="Navigasi utama">
-  <a class="logo" href="#atas">Z<i>.</i></a>
-  <a href="#tentang" data-nav="tentang">Tentang</a>
-  <a href="#bukti" data-nav="bukti" class="hide">Bukti</a>
-  <a href="#channel" data-nav="channel">Channel</a>
-  <a href="#karya" data-nav="karya">Karya</a>
-  <a href="#keahlian" data-nav="keahlian" class="hide">Keahlian</a>
-  <a href="#kontak" data-nav="kontak">Kontak</a>
-  <button id="themeBtn" type="button" aria-label="Ganti mode terang gelap">Terang</button>
-</nav>
-<header class="hero" id="atas">
-  <canvas id="contours" data-parallax="0.12" aria-hidden="true"></canvas>
-  <div class="layer orb" data-parallax="-0.18" aria-hidden="true"></div>
-  <div class="layer ring" data-parallax="0.22" aria-hidden="true"></div>
-  <div class="chip chip-a" style="right:12vw;top:24vh" data-parallax="-0.3">Bedah <b>3D</b></div>
-  <div class="chip chip-b" style="left:6vw;bottom:34vh;animation-delay:-2s" data-parallax="0.28">Peta <b>Geografi</b></div>
-  <div class="chip chip-c" style="right:22vw;bottom:30vh;animation-delay:-3.5s" data-parallax="-0.22">Tayang <b>Harian</b></div>
-  <div class="hero-meta"><span>Tegalan · Jawa Tengah · Indonesia</span><span><b>Cutaway</b> × Kontur</span><span>Finance &amp; Operasional · Kreator Video</span></div>
-  <h1 aria-label="Zidan Bagus Setiawan">
-    <span class="row"><span class="inner" style="--d:0">Zidan</span></span>
-    <span class="row"><span class="inner outline" style="--d:1">Bagus</span></span>
-    <span class="row"><span class="inner ital" style="--d:2">Setiawan</span></span>
-  </h1>
-  <div class="scroll-hint">Scroll untuk membedah ↓</div>
-  <div class="hero-bottom">
-    <p class="lead">Siang hari mengurus <strong>keuangan &amp; operasional agensi kapal</strong> di Palembang. Di luar itu, membelah benda lewat <strong>animasi 3D</strong> dan membaca dunia lewat <strong>peta yang tampak salah</strong>.</p>
-    <div class="hero-cut">
-      <figure class="cut" style="--p:50%">
-        <img src="cut-luar.svg" alt="Kabel bawah laut dari luar, utuh di dasar laut" loading="lazy">
-        <img class="dalam" src="cut-dalam.svg" alt="Kabel bawah laut dibelah, tujuh lapisan pelindungnya terlihat" loading="lazy">
-        <span class="garis" aria-hidden="true"></span>
-        <input type="range" min="0" max="100" value="50" aria-label="Geser untuk membelah kabel bawah laut, luar ke dalam">
-        <figcaption><span>Dalam</span><span>Luar</span></figcaption>
-      </figure>
-      <p>Geser — bedah kabelnya</p>
-    </div>
-    <div class="cta"><a class="btn fill" href="#channel">Lihat dua channel ↗</a><a class="btn" href="#tentang">Tentang saya</a></div>
-  </div>
-</header>
-<div class="marquee" aria-hidden="true"><div class="track" id="track"></div></div>
-<section id="tentang">
-  <div class="label reveal">Lapisan 1 · Siapa</div>
-  <div class="about-grid">
-    <dl class="dossier reveal">
-      <div><dt>Domisili</dt><dd>Tegalan, Jawa Tengah</dd></div>
-      <div><dt>Pekerjaan</dt><dd>Staf Finance &amp; Operasional</dd></div>
-      <div><dt>Instansi</dt><dd>PT. Bayungraya Lalan Agency</dd></div>
-      <div><dt>Bidang</dt><dd>Agensi kapal · Palembang</dd></div>
-      <div><dt>Channel</dt><dd>BedahDalam 3D · Drawn Wrong</dd></div>
-    </dl>
-    <div class="reveal">
-      <p class="big-text">Dua cara melihat dunia: <em>membelah benda</em> untuk tahu cara kerjanya, dan <em>membaca peta</em> untuk tahu kenapa batasnya aneh.</p>
-      <div class="cols">
-        <p>Sebagai Staf Finance &amp; Operasional di PT. Bayungraya Lalan Agency, agensi kapal yang berbasis di Palembang, pekerjaan saya menuntut ketelitian: administrasi keuangan, pencatatan, dan alur operasional yang rapi.</p>
-        <p>Di luar pekerjaan, saya membuat video edukasi pendek. BedahDalam 3D membedah bagian dalam benda lewat animasi 3D berbahasa Indonesia dan tayang harian. Drawn Wrong mengangkat cerita peta geografi berbahasa Inggris untuk audiens internasional.</p>
-      </div>
-    </div>
-  </div>
-</section>
-<section id="bukti" style="padding-top:0">
-  <div class="label reveal">Lapisan 2 · Bukti</div>
-  <h2 class="reveal">6.091 orang menonton<br><em>kabel bawah laut dibelah.</em></h2>
-  <div class="stats reveal">
-    <div class="stat"><span class="tag">Facebook · BedahDalam</span><div class="num"><span data-count="5000">5.000</span><small>+</small></div><p>Views dicapai beberapa episode di Facebook.</p></div>
-    <div class="stat"><span class="tag">YouTube · BedahDalam</span><div class="num"><span data-count="1000">1.000</span><small>+</small></div><p>Views dicapai beberapa episode di YouTube.</p></div>
-    <div class="stat"><span class="tag">Ritme tayang</span><div class="num">Harian</div><p>Episode baru BedahDalam 3D setiap hari.</p></div>
-    <div class="stat"><span class="tag">Drawn Wrong</span><div class="num">AS</div><p>Penonton terbesar berasal dari Amerika Serikat.</p></div>
-  </div>
-</section>
-<section id="channel" style="padding-top:0">
-  <div class="label reveal">Lapisan 3 · Dua channel</div>
-  <h2 class="reveal">Satu tayang harian,<br><em>satu ditonton dari Amerika.</em></h2>
-  <div class="switch reveal" role="tablist" aria-label="Pilih channel">
-    <button type="button" class="on" data-mode="cut" role="tab" aria-selected="true">BedahDalam 3D</button>
-    <button type="button" data-mode="map" role="tab" aria-selected="false">Drawn Wrong</button>
-  </div>
-  <div class="stage reveal" id="stage" data-mode="cut">
-    <div class="visual" aria-hidden="true">
-      <svg viewBox="0 0 600 560" preserveAspectRatio="xMidYMid slice">
-        <g id="mapGroup" fill="none" stroke="var(--teal)" stroke-width="1.6">
-          <path d="M70 470 C150 360 90 300 190 235 C290 170 250 90 380 55 C470 30 520 90 545 45" opacity=".35"/>
-          <path d="M40 510 C140 400 120 330 225 270 C330 210 300 120 420 88 C500 66 545 120 575 80" opacity=".55"/>
-          <path d="M95 430 C175 335 145 275 240 215 C330 158 315 95 425 62" opacity=".8"/>
-          <path d="M150 390 C215 315 195 260 275 208 C350 160 350 105 445 78"/>
-          <path d="M120 300 L300 210 L470 250 L390 410 L190 430 Z" stroke="var(--gold)" stroke-dasharray="7 8" stroke-width="2.4"/>
-          <circle class="pin" cx="305" cy="300" r="14" fill="var(--orange)" stroke="none"/>
-          <circle cx="305" cy="300" r="34" stroke="var(--orange)" opacity=".6"/>
-          <text x="330" y="292" fill="var(--ink)" stroke="none" font-family="JetBrains Mono" font-size="15" letter-spacing="3">EXCLAVE?</text>
-          <text x="330" y="318" fill="var(--mut)" stroke="none" font-family="JetBrains Mono" font-size="12">the map is wrong</text>
-        </g>
-        <g id="cutGroup">
-          <g class="slice s1"><path d="M300 90 L470 185 L300 280 L130 185 Z" fill="var(--orange)" opacity=".92"/></g>
-          <g class="slice s3"><path d="M170 360 L300 432 L430 360 L430 455 L300 527 L170 455 Z" fill="var(--gold)" opacity=".92"/></g>
-          <path d="M130 215 L300 310 L470 215 L470 330 L300 425 L130 330 Z" fill="var(--teal)" opacity=".88"/>
-          <circle cx="300" cy="300" r="46" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/>
-          <circle cx="300" cy="300" r="18" fill="var(--orange)"/>
-          <text x="300" y="66" text-anchor="middle" fill="var(--ink)" font-family="JetBrains Mono" font-size="15" letter-spacing="4">CUTAWAY VIEW</text>
-        </g>
-      </svg>
-    </div>
-    <div class="panel"><div class="fade-swap" id="panelSwap">
-      <span class="kicker" id="pKicker">Animasi 3D · Bahasa Indonesia</span>
-      <h3 id="pTitle">BedahDalam 3D</h3>
-      <p id="pDesc">Membelah benda lapis demi lapis untuk menunjukkan cara kerjanya — dari rem lift sampai kabel bawah laut. Tayang harian, ringkas, dan visual.</p>
-      <ul id="pTags"><li>3D Cutaway</li><li>Tayang Harian</li><li>Indonesia</li></ul>
-      <div class="links" id="pLinks">
-        <a class="btn fill" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener">YouTube ↗</a>
-        <a class="btn" href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener">Facebook ↗</a>
-      </div>
-    </div></div>
-  </div>
-</section>
-<section id="karya" style="padding-top:0">
-  <div class="label reveal">Lapisan 4 · Karya</div>
-  <h2 class="reveal">Lima episode terkuat,<br><em>ketuk untuk memutar.</em></h2>
-  <div class="work-filter reveal" role="group" aria-label="Saring karya berdasarkan channel">
-    <button type="button" class="on" data-filter="all" aria-pressed="true">Semua</button>
-    <button type="button" data-filter="bedah" aria-pressed="false">BedahDalam 3D</button>
-    <button type="button" data-filter="drawn" aria-pressed="false">Drawn Wrong</button>
-  </div>
-  <p class="sr-only" id="workStatus" aria-live="polite">Menampilkan 5 karya</p>
-  <div class="works" data-filter="all">
-    <article class="work reveal" data-channel="bedah">
-      <div class="frame"><button type="button" class="play" data-video="9EroiHpQWQg" data-title="BedahDalam 3D Ep 010 Kabel Bawah Laut" aria-label="Putar video BedahDalam 3D Ep 010 Kabel Bawah Laut"><img src="https://i.ytimg.com/vi/9EroiHpQWQg/hqdefault.jpg" alt="Thumbnail BedahDalam 3D Ep 010 Kabel Bawah Laut" loading="lazy"><span class="play-ico" aria-hidden="true">▶</span><span class="play-txt">Ketuk untuk memutar</span></button></div>
-      <div class="meta"><small>BedahDalam 3D · Ep 010</small><h3>Kabel Bawah Laut</h3><p><b>6.091 views</b> Facebook · <b>1.161 views</b> YouTube</p><p class="case">Pertanyaan sederhana — bagaimana internet menyeberangi samudra — dijawab dengan membelah kabelnya lapis demi lapis. Hasilnya episode terkuat channel ini di Facebook.</p></div>
-    </article>
-    <article class="work reveal" data-channel="bedah">
-      <div class="frame"><button type="button" class="play" data-video="p2Sg5GI9t2E" data-title="BedahDalam 3D Ep 011 Banjir" aria-label="Putar video BedahDalam 3D Ep 011 Banjir"><img src="https://i.ytimg.com/vi/p2Sg5GI9t2E/hqdefault.jpg" alt="Thumbnail BedahDalam 3D Ep 011 Banjir" loading="lazy"><span class="play-ico" aria-hidden="true">▶</span><span class="play-txt">Ketuk untuk memutar</span></button></div>
-      <div class="meta"><small>BedahDalam 3D · Ep 011</small><h3>Banjir</h3><p><b>5.736 views</b> di Facebook</p><p class="case">Topik yang dekat dengan keseharian dibuka sebagai pertanyaan, lalu mekanismenya dibedah secara visual. Views-nya melonjak hingga jadi breakout ketiga berturut-turut di Facebook.</p></div>
-    </article>
-    <article class="work reveal" data-channel="bedah">
-      <div class="frame"><button type="button" class="play" data-video="JTz4wMkhgkI" data-title="BedahDalam 3D Ep 009 Rem Lift" aria-label="Putar video BedahDalam 3D Ep 009 Rem Lift"><img src="https://i.ytimg.com/vi/JTz4wMkhgkI/hqdefault.jpg" alt="Thumbnail BedahDalam 3D Ep 009 Rem Lift" loading="lazy"><span class="play-ico" aria-hidden="true">▶</span><span class="play-txt">Ketuk untuk memutar</span></button></div>
-      <div class="meta"><small>BedahDalam 3D · Ep 009</small><h3>Rem Lift</h3><p><b>5.604 views</b> Facebook · <b>950+ views</b> YouTube</p><p class="case">Rasa takut yang akrab — lift jatuh — diubah jadi rasa ingin tahu, lalu rem pengamannya ditunjukkan dari dalam. Salah satu breakout awal BedahDalam 3D di Facebook.</p></div>
-    </article>
-    <article class="work reveal" data-channel="bedah">
-      <div class="frame"><button type="button" class="play" data-video="ixSnLqLDDAI" data-title="BedahDalam 3D Ep 006 Peredam Gempa" aria-label="Putar video BedahDalam 3D Ep 006 Peredam Gempa"><img src="https://i.ytimg.com/vi/ixSnLqLDDAI/hqdefault.jpg" alt="Thumbnail BedahDalam 3D Ep 006 Peredam Gempa" loading="lazy"><span class="play-ico" aria-hidden="true">▶</span><span class="play-txt">Ketuk untuk memutar</span></button></div>
-      <div class="meta"><small>BedahDalam 3D · Ep 006</small><h3>Peredam Gempa</h3><p><b>1.142 views</b> di YouTube</p><p class="case">Bagaimana gedung tinggi menahan gempa? Peredamnya dibelah agar cara kerjanya terlihat. Di YouTube, episode ini melonjak pada malam tayangnya.</p></div>
-    </article>
-    <article class="work reveal" data-channel="drawn">
-      <div class="frame"><button type="button" class="play" data-video="D3-7qh61TSc" data-title="Drawn Wrong Ep 1 Baarle" aria-label="Putar video Drawn Wrong Ep 1 Baarle"><img src="https://i.ytimg.com/vi/D3-7qh61TSc/hqdefault.jpg" alt="Thumbnail Drawn Wrong Ep 1 Baarle" loading="lazy"><span class="play-ico" aria-hidden="true">▶</span><span class="play-txt">Ketuk untuk memutar</span></button></div>
-      <div class="meta"><small>Drawn Wrong · Ep 1</small><h3>Baarle</h3><p><b>1.125 views</b> YouTube · <b>273 views</b> Facebook · penonton terbesar AS</p><p class="case">Satu kota, dua negara: peta eksklave Baarle yang tampak mustahil diceritakan dalam bahasa Inggris. Penonton terbesarnya datang dari Amerika Serikat.</p></div>
-    </article>
-  </div>
-</section>
-<section id="keahlian" style="padding-top:0">
-  <div class="label reveal">Lapisan 5 · Keahlian</div>
-  <h2 class="reveal">Video harian, keuangan kapal,<br><em>otomasi data.</em></h2>
-  <div class="skills">
-    <article class="skill reveal" data-n="01"><div class="ico">3D</div><h3>Produksi Video Pendek 3D Explainer</h3><p>Episode baru tayang setiap hari. Tiga episode berturut-turut menembus 5.000+ views di Facebook — naskah, animasi cutaway, narasi, dan QC dikerjakan dalam satu alur produksi.</p></article>
-    <article class="skill reveal" data-n="02"><div class="ico">§</div><h3>Administrasi Keuangan Operasional</h3><p>Pekerjaan harian sebagai Staf Finance &amp; Operasional agensi kapal di Palembang: pencatatan dan rekonsiliasi keuangan operasional yang terdokumentasi rapi.</p></article>
-    <article class="skill reveal" data-n="03"><div class="ico">&lt;/&gt;</div><h3>Otomasi Data Excel &amp; Python</h3><p>Pengolahan dan validasi data operasional dengan Excel dan Python — halaman portofolio ini pun dibangun sebagai satu file HTML ringan, tanpa framework.</p></article>
-  </div>
-</section>
-<section id="kontak" class="contact" style="padding-top:0">
-  <div class="label reveal">Lapisan 6 · Kontak</div>
-  <h2 class="reveal">Tonton di YouTube<br><em>dan Facebook.</em></h2>
-  <div class="contact-grid reveal">
-    <a class="card" href="https://www.youtube.com/@bedahdalam3d" target="_blank" rel="noopener"><span><small>YouTube · Indonesia</small><strong>@bedahdalam3d</strong></span><span class="arrow">↗</span></a>
-    <a class="card" href="https://www.facebook.com/bedahdalam3d" target="_blank" rel="noopener"><span><small>Facebook · Indonesia</small><strong>BedahDalam 3D</strong></span><span class="arrow">↗</span></a>
-    <a class="card" href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener"><span><small>YouTube · English</small><strong>@drawnwrongdaily</strong></span><span class="arrow">↗</span></a>
-    <a class="card" href="https://www.facebook.com/drawnwrong" target="_blank" rel="noopener"><span><small>Facebook · English</small><strong>facebook.com/drawnwrong</strong></span><span class="arrow">↗</span></a>
-  </div>
-</section>
-<footer><span>Zidan Bagus Setiawan · Tegalan, Jawa Tengah</span><a href="#atas">Kembali ke atas ↑</a></footer>
-<div id="robotWrap">
-  <div id="robotHint">Tanya tentang Zidan</div>
-  <div id="robotPanel" role="dialog" aria-label="Robot pemandu portofolio Zidan" aria-hidden="true">
-    <div class="robot-head">
-      <div><strong>Robot Pemandu</strong><small>Profil Zidan · jawaban terkurasi</small></div>
-      <div class="robot-tools">
-        <button type="button" id="robotSound" aria-pressed="false">Suara: Mati</button>
-        <button type="button" id="robotClose" aria-label="Tutup panel robot">Tutup</button>
-      </div>
-    </div>
-    <div id="robotLog" aria-live="polite"></div>
-    <div id="robotQuick" role="group" aria-label="Pertanyaan siap klik"></div>
-    <form id="robotForm">
-      <input id="robotInput" type="text" autocomplete="off" placeholder="Ketik pertanyaanmu…" aria-label="Ketik pertanyaan tentang Zidan">
-      <button type="submit">Kirim</button>
-    </form>
-  </div>
-  <button type="button" id="robotBtn" aria-label="Buka robot pemandu, tanya tentang Zidan" aria-expanded="false" aria-controls="robotPanel">
-    <svg viewBox="0 0 100 100" aria-hidden="true">
-      <line x1="50" y1="8" x2="50" y2="22" stroke="var(--teal)" stroke-width="4" stroke-linecap="round"/>
-      <circle cx="50" cy="8" r="6" fill="var(--orange)"/>
-      <rect x="6" y="44" width="10" height="22" rx="5" fill="var(--teal)"/>
-      <rect x="84" y="44" width="10" height="22" rx="5" fill="var(--teal)"/>
-      <rect x="16" y="20" width="68" height="62" rx="20" fill="var(--bg2)" stroke="var(--line)" stroke-width="2"/>
-      <path d="M24 78 C38 66 46 74 56 64 C66 54 72 60 78 52" fill="none" stroke="var(--teal)" stroke-width="2" opacity=".55"/>
-      <g class="robot-eye"><circle cx="37" cy="46" r="9" fill="#fff"/><circle class="robot-pupil" cx="37" cy="46" r="4.5" fill="#101613"/></g>
-      <g class="robot-eye"><circle cx="63" cy="46" r="9" fill="#fff"/><circle class="robot-pupil" cx="63" cy="46" r="4.5" fill="#101613"/></g>
-      <rect id="robotMouth" x="38" y="64" width="24" height="7" rx="3.5" fill="var(--orange)"/>
-    </svg>
-  </button>
+<div class="specimen">
+<div id="scene"><div class="aura" aria-hidden="true"></div>
+<picture><source media="(max-width: 700px)" srcset="assets/compact.webp"><img src="assets/core.webp" width="1400" height="933" fetchpriority="high" alt="Ilustrasi kabel bawah laut terbuka dengan pelindung baja, isolator, tembaga dan serat optik."></picture>
+<div id="reveal"><img id="jacket" alt="" width="1080" height="720" data-src="assets/shell.webp"></div>
+<div id="scan"></div>
 </div>
-<script>
-const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
-const intro=document.getElementById('intro');
-function closeIntro(){intro.classList.add('done');setTimeout(()=>intro.remove(),900)}
-if(reduced){intro.remove()}else{setTimeout(closeIntro,1450);intro.addEventListener('click',closeIntro);intro.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' ')closeIntro()})}
-const words=['Bedah 3D','Peta Geografi','Cutaway','Kontur','Tayang Harian','Drawn Wrong'];
-const chunk=words.map((w,i)=>`<span class="${['','o','t','r'][i%4]}">${w} ✦</span>`).join('');
-document.getElementById('track').innerHTML=chunk+chunk;
-const btn=document.getElementById('themeBtn');
-btn.onclick=()=>{const h=document.documentElement;const light=h.dataset.theme!=='light';h.dataset.theme=light?'light':'dark';btn.textContent=light?'Gelap':'Terang'};
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-const navIo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll('[data-nav]').forEach(a=>a.classList.toggle('active',a.dataset.nav===e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
-['tentang','bukti','channel','karya','keahlian','kontak'].forEach(id=>navIo.observe(document.getElementById(id)));
-const cio=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cio.unobserve(e.target);const end=+e.target.dataset.count,t0=performance.now();
- (function tick(t){const p=reduced?1:Math.min(1,(t-t0)/1500),ease=1-Math.pow(1-p,3);e.target.textContent=Math.round(end*ease).toLocaleString('id-ID');if(p<1)requestAnimationFrame(tick)})(t0)}),{threshold:.5});
-document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
-const layers=[...document.querySelectorAll('[data-parallax]')];let ticking=false;
-addEventListener('scroll',()=>{if(reduced||ticking)return;ticking=true;requestAnimationFrame(()=>{const y=scrollY;if(y<innerHeight*1.25)layers.forEach(el=>{el.style.translate=`0 ${y*parseFloat(el.dataset.parallax)}px`});ticking=false})},{passive:true});
-const cv=document.getElementById('contours'),ctx=cv.getContext('2d');let W,H,t=0;
-function size(){W=cv.width=cv.offsetWidth*devicePixelRatio;H=cv.height=cv.offsetHeight*devicePixelRatio}
-size();addEventListener('resize',size);
-function draw(){t+=.006;ctx.clearRect(0,0,W,H);const dark=document.documentElement.dataset.theme!=='light';
- for(let k=0;k<9;k++){ctx.beginPath();for(let x=0;x<=W;x+=14){const y=H*(.18+k*.09)+Math.sin(x*.0016+t+k*.7)*46*devicePixelRatio+Math.sin(x*.004-t*1.4+k)*16*devicePixelRatio;x?ctx.lineTo(x,y):ctx.moveTo(x,y)}
- ctx.strokeStyle=k%3===0?'rgba(255,106,61,.34)':dark?'rgba(46,230,200,.26)':'rgba(8,127,109,.30)';ctx.lineWidth=devicePixelRatio;ctx.stroke()}
- if(!reduced)requestAnimationFrame(draw)}
-draw();
-const data={
- cut:{k:'Animasi 3D · Bahasa Indonesia',t:'BedahDalam 3D',d:'Membelah benda lapis demi lapis untuk menunjukkan cara kerjanya — dari rem lift sampai kabel bawah laut. Tayang harian, ringkas, dan visual.',tags:['3D Cutaway','Tayang Harian','Indonesia'],links:[['YouTube ↗','https://www.youtube.com/@bedahdalam3d'],['Facebook ↗','https://www.facebook.com/bedahdalam3d']]},
- map:{k:'Geography & Map Stories · English',t:'Drawn Wrong',d:'The map is wrong. Here is why. Cerita eksklave dan batas negara yang tampak mustahil, untuk audiens internasional — penonton terbesar dari Amerika Serikat.',tags:['Map Stories','English','US Audience'],links:[['YouTube ↗','https://www.youtube.com/@drawnwrongdaily'],['Facebook ↗','https://www.facebook.com/drawnwrong']]}
-};
-const stage=document.getElementById('stage'),swap=document.getElementById('panelSwap');
-document.querySelectorAll('.switch button').forEach(b=>b.onclick=()=>{
- document.querySelectorAll('.switch button').forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-selected',x===b)});
- const d=data[b.dataset.mode];swap.classList.add('out');
- setTimeout(()=>{stage.dataset.mode=b.dataset.mode;
-  document.getElementById('pKicker').textContent=d.k;document.getElementById('pTitle').textContent=d.t;document.getElementById('pDesc').textContent=d.d;
-  document.getElementById('pTags').innerHTML=d.tags.map(x=>`<li>${x}</li>`).join('');
-  document.getElementById('pLinks').innerHTML=d.links.map((l,i)=>`<a class="btn ${i?'':'fill'}" href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join('');
-  swap.classList.remove('out')},reduced?0:340)});
-document.querySelectorAll('.play').forEach(b=>b.onclick=()=>{
- const f=document.createElement('iframe');
- f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.video}?autoplay=1&rel=0`;
- f.title=b.dataset.title;f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
- f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
- b.replaceWith(f);f.focus()});
-const cutEl=document.querySelector('.cut');
-if(cutEl){const range=cutEl.querySelector('input');
- range.addEventListener('input',e=>cutEl.style.setProperty('--p',e.target.value+'%'))}
-const workGrid=document.querySelector('.works'),workCards=[...document.querySelectorAll('.work')],workStatus=document.getElementById('workStatus');
-document.querySelectorAll('.work-filter button').forEach(b=>b.onclick=()=>{
- document.querySelectorAll('.work-filter button').forEach(x=>{const on=x===b;x.classList.toggle('on',on);x.setAttribute('aria-pressed',on)});
- const f=b.dataset.filter;let shown=0;
- const apply=()=>{workGrid.dataset.filter=f;workCards.forEach(c=>{const match=f==='all'||c.dataset.channel===f;c.classList.toggle('is-hidden',!match);if(match)shown++});
-  workStatus.textContent=`Menampilkan ${shown} karya`;
-  requestAnimationFrame(()=>requestAnimationFrame(()=>workCards.forEach(c=>c.classList.remove('filter-out'))))};
- if(reduced){apply()}else{workCards.forEach(c=>c.classList.add('filter-out'));setTimeout(apply,240)}});
-/* Robot pemandu: jawaban terkurasi, tanpa server dan tanpa API key */
-const robotBtn=document.getElementById('robotBtn'),robotPanel=document.getElementById('robotPanel'),
-robotLog=document.getElementById('robotLog'),robotQuick=document.getElementById('robotQuick'),
-robotForm=document.getElementById('robotForm'),robotInput=document.getElementById('robotInput'),
-robotSound=document.getElementById('robotSound'),robotHint=document.getElementById('robotHint');
-let soundOn=false,robotGreeted=false,talkTimer=null;
-const robotQA=[
- {q:'Siapa Zidan?',keys:['siapa','profil','tentang zidan','perkenalan','bio'],a:'Halo! Zidan Bagus Setiawan berasal dari Tegalan, Jawa Tengah. Siang hari ia bekerja sebagai Staf Finance & Operasional di PT. Bayungraya Lalan Agency, agensi kapal di Palembang. Di luar itu, ia membuat video edukasi pendek lewat dua channel: BedahDalam 3D dan Drawn Wrong.'},
- {q:'Channel-nya apa?',keys:['channel','kanal','youtube','facebook','bedahdalam','drawn wrong','drawn'],a:'Ada dua channel. BedahDalam 3D berbahasa Indonesia, membedah bagian dalam benda lewat animasi 3D dan tayang harian, dengan beberapa episode mencapai 5.000+ views di Facebook dan 1.000+ di YouTube. Drawn Wrong berbahasa Inggris, bercerita tentang peta geografi yang tampak salah, dengan penonton terbesar dari Amerika Serikat. Tautannya ada di bagian Kontak halaman ini.'},
- {q:'Karya terbaiknya?',keys:['karya','terbaik','video terbaik','episode','views','populer','banjir','kabel','rem lift','baarle','gempa'],a:'Karya terkuatnya antara lain Kabel Bawah Laut dengan 6.091 views di Facebook, Banjir 5.736 views, dan Rem Lift 5.604 views. Di YouTube ada Peredam Gempa dan Baarle dari Drawn Wrong. Semuanya bisa diputar langsung di bagian Karya Pilihan halaman ini.'},
- {q:'Bisa pesan video?',keys:['pesan','order','jasa','buat video','buatkan','proyek','project','kerja sama','kolaborasi','freelance'],a:'Zidan terbuka untuk proyek video pendek 3D explainer. Untuk membicarakannya, hubungi ia lewat tautan channel resmi di bagian Kontak halaman ini. Soal harga dibicarakan langsung sesuai kebutuhan proyeknya.'},
- {q:'Berapa harganya?',keys:['harga','biaya','tarif','bayar','budget','berapa'],a:'Harga tidak dicantumkan di halaman ini karena tergantung kebutuhan proyek. Silakan hubungi Zidan lewat tautan channel resmi di bagian Kontak untuk membicarakannya langsung.'},
- {q:'Keahliannya apa?',keys:['keahlian','skill','bisa apa','kemampuan','excel','python','otomasi','3d'],a:'Keahlian Zidan ada tiga: produksi video pendek 3D explainer, administrasi keuangan operasional, dan otomasi data dengan Excel dan Python.'},
- {q:'Di mana tinggal?',keys:['tinggal','domisili','alamat','dari mana','asal','tegalan','jawa tengah'],a:'Zidan tinggal di Tegalan, Jawa Tengah, Indonesia.'},
- {q:'Kerjanya apa?',keys:['kerja','pekerjaan','profesi','kantor','finance','operasional','agensi','kapal','palembang'],a:'Pekerjaan utama Zidan adalah Staf Finance & Operasional di PT. Bayungraya Lalan Agency, agensi kapal yang berbasis di Palembang. Membuat video adalah kegiatan kreatifnya di luar pekerjaan.'},
- {q:'Cara menghubungi?',keys:['kontak','hubungi','menghubungi','email','telepon','whatsapp','dm','chat'],a:'Cara menghubungi Zidan adalah lewat kanal resminya: YouTube dan Facebook BedahDalam 3D, serta YouTube dan Facebook Drawn Wrong. Semua tautannya ada di bagian Kontak di halaman ini.'},
- {q:'Kamu siapa?',keys:['kamu siapa','robot','ai','nama kamu'],a:'Saya robot pemandu portofolio ini. Saya menjawab pertanyaan tentang Zidan dari data profil yang sudah disiapkan, jadi jawabannya selalu sesuai fakta di halaman ini.'}
-];
-const robotFallback='Maaf, saya belum bisa menjawab itu. Saya hanya tahu seputar profil Zidan: siapa dia, channel dan karya terbaiknya, keahliannya, tempat tinggalnya, pekerjaannya, dan cara menghubunginya. Coba ketuk salah satu tombol pertanyaan, atau lihat tautan channel di bagian Kontak.';
-function robotSay(text,speak=true){
- const div=document.createElement('div');div.className='msg bot';div.textContent=text;robotLog.appendChild(div);
- robotLog.scrollTop=robotLog.scrollHeight;
- robotBtn.classList.add('talking');clearTimeout(talkTimer);
- const stopTalk=()=>robotBtn.classList.remove('talking');
- if(speak&&soundOn&&'speechSynthesis' in window){
-  speechSynthesis.cancel();
-  const u=new SpeechSynthesisUtterance(text);u.lang='id-ID';u.rate=1.02;
-  const voice=speechSynthesis.getVoices().find(v=>v.lang&&v.lang.toLowerCase().startsWith('id'));
-  if(voice)u.voice=voice;
-  u.onend=stopTalk;u.onerror=stopTalk;speechSynthesis.speak(u);
-  talkTimer=setTimeout(stopTalk,Math.min(20000,text.length*90));
- }else{talkTimer=setTimeout(stopTalk,reduced?300:Math.min(6000,600+text.length*28))}
-}
-function robotAsk(text){
- const div=document.createElement('div');div.className='msg user';div.textContent=text;robotLog.appendChild(div);
- robotLog.scrollTop=robotLog.scrollHeight;
- const t=' '+text.toLowerCase().replace(/[^a-z0-9 ]/g,' ')+' ';
- let best=null,bestScore=0;
- robotQA.forEach(item=>{let score=0;item.keys.forEach(k=>{if(t.includes(k))score+=k.length});if(score>bestScore){bestScore=score;best=item}});
- setTimeout(()=>robotSay(best?best.a:robotFallback),reduced?0:350);
-}
-robotQA.slice(0,7).concat(robotQA[8]).forEach(item=>{
- const b=document.createElement('button');b.type='button';b.textContent=item.q;
- b.onclick=()=>robotAsk(item.q);robotQuick.appendChild(b);
-});
-function robotToggle(open){
- robotPanel.classList.toggle('open',open);
- robotPanel.setAttribute('aria-hidden',String(!open));
- robotBtn.setAttribute('aria-expanded',String(open));
- robotHint.style.display=open?'none':'';
- if(open){
-  if(!robotGreeted){robotGreeted=true;robotSay('Halo! Saya robot pemandu Zidan. Tanya saya tentang profil, channel, karya terbaik, atau cara menghubunginya — ketuk tombol pertanyaan atau ketik sendiri.')}
-  robotInput.focus();
- }else if('speechSynthesis' in window){speechSynthesis.cancel();robotBtn.classList.remove('talking')}
-}
-robotBtn.onclick=()=>robotToggle(!robotPanel.classList.contains('open'));
-document.getElementById('robotClose').onclick=()=>{robotToggle(false);robotBtn.focus()};
-robotSound.onclick=()=>{
- soundOn=!soundOn;
- robotSound.textContent=soundOn?'Suara: Nyala':'Suara: Mati';
- robotSound.setAttribute('aria-pressed',String(soundOn));
- if(!soundOn&&'speechSynthesis' in window){speechSynthesis.cancel();robotBtn.classList.remove('talking')}
-};
-robotForm.addEventListener('submit',e=>{
- e.preventDefault();const v=robotInput.value.trim();if(!v)return;
- robotInput.value='';robotAsk(v);
-});
-addEventListener('keydown',e=>{
- if(e.key==='Escape'&&robotPanel.classList.contains('open')){robotToggle(false);robotBtn.focus()}
-});
-if(!reduced){
- const pupils=document.querySelectorAll('.robot-pupil');
- addEventListener('pointermove',e=>{
-  const r=robotBtn.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2;
-  const dx=e.clientX-cx,dy=e.clientY-cy,d=Math.hypot(dx,dy)||1,m=Math.min(3,d/60);
-  pupils.forEach(p=>p.style.transform=`translate(${dx/d*m}px,${dy/d*m}px)`);
- },{passive:true});
-}
-</script>
-</body>
-</html>
+<div class="js controls">
+<div class="slider"><button id="closeCable">Utuh</button><input type="range" aria-label="Buka lapisan kabel" min="0" max="100" value="100" step="1" id="range"><button id="openCable">Terbelah</button></div>
+<div class="detail"><button id="layer" aria-haspopup="dialog">Lapisan kabel <span>+</span></button><button id="rotate" hidden aria-label="Putar kabel 3D">Putar</button><button id="mode" aria-pressed="false">Coba 3D</button></div>
+<span id="renderStatus" role="status"></span>
+</div></div>
+<div class="rail"><a href="#karya" data-pick="0"><span class="mono">01 / 05 &nbsp; BedahDalam 3D</span><b>Kabel Bawah Laut <span class="arrow" aria-hidden="true"></span></b></a></div>
+</section>
+<div id="bridge" aria-hidden="true"><svg viewBox="0 0 1440 170" preserveAspectRatio="none"><defs><linearGradient id="ink"><stop stop-color="#5be4c7"/><stop offset="1" stop-color="#ff7746"/></linearGradient></defs><path d="M-10 24C370 -55 538 108 877 79 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111" stroke="url(#ink)" opacity=".25" fill="none"/><path d="M-10 28C370 -46 538 116 877 81 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111" stroke="url(#ink)" opacity=".25" fill="none"/><path d="M-10 32C370 -37 538 124 877 83 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111" stroke="url(#ink)" opacity=".25" fill="none"/><path d="M-10 40C370 -19 538 140 877 87 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111" stroke="url(#ink)" opacity=".25" fill="none"/><path d="M-10 44C370 -10 538 148 877 89 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111" stroke="url(#ink)" opacity=".25" fill="none"/><path d="M-10 48C370 -1 538 156 877 91 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111" stroke="url(#ink)" opacity=".25" fill="none"/><path id="trace" pathLength="1" stroke="url(#ink)" fill="none" stroke-width="2" d="M-10 36C370 -28 538 132 877 85 S1090 24 1189 78 L1244 130 1281 94 1358 161 1460 111"/></svg></div>
+<section class="paper" id="karya" aria-label="Karya pilihan"><div class="wrap chapter">
+<div class="headrow"><h2 class="mono">Karya pilihan</h2><div class="js filters" role="group" aria-label="Filter kanal"><button aria-pressed="true">Semua</button><button aria-pressed="false">BedahDalam 3D</button><button aria-pressed="false">Drawn Wrong</button></div></div>
+<div class="js feature">
+<div class="poster"><button class="watch" aria-label="Putar karya pilihan"><img alt="" id="still" loading="lazy" width="1152" height="768"><span class="disc"><i class="play"></i></span></button><div class="progress" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div><div class="sequence"><span class="mono" id="caption">Ilustrasi konsep</span><div><button id="prev" aria-label="Sebelumnya"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M21 12H3M10 5L3 12L10 19"/></svg> Sebelumnya</button><button id="next" aria-label="Berikutnya">Berikutnya <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 12H21M14 5L21 12L14 19"/></svg></button></div></div></div>
+<div class="story" aria-live="polite"><p class="mono" id="meta"></p><h3 id="title"></h3><p id="question"></p>
+<div class="actions"><button class="pill watch">Putar episode <i class="play"></i></button><a class="under" id="out" href="https://www.youtube.com/@drawnwrongdaily" target="_blank" rel="noopener">YouTube <span class="arrow" aria-hidden="true"></span></a></div></div>
+</div>
+<div id="index" aria-label="Daftar episode" role="group">
+<a href="https://www.youtube.com/watch?v=9EroiHpQWQg" data-ep="010" data-q="Bagaimana internet menyeberangi samudra?" id="kabel"><span>01</span> Kabel Bawah Laut</a>
+<a href="https://www.youtube.com/watch?v=D3-7qh61TSc" data-ep="01" data-q="Bagaimana satu rumah bisa berada di dua negara?" id="baarle"><span>02</span> Baarle</a>
+<a href="https://www.youtube.com/watch?v=p2Sg5GI9t2E" data-ep="011" data-q="Apa yang terjadi ketika saluran air tak sanggup menampung hujan?" id="banjir"><span>03</span> Banjir</a>
+<a href="https://www.youtube.com/watch?v=JTz4wMkhgkI" data-ep="009" data-q="Apa yang menghentikan lift saat meluncur terlalu cepat?" id="lift"><span>04</span> Rem Lift</a>
+<a href="https://www.youtube.com/watch?v=ixSnLqLDDAI" data-ep="006" data-q="Bagaimana gedung tinggi meredam guncangan?" id="gempa"><span>05</span> Peredam Gempa</a>
+</div></div></section>
+<section id="proses" class="wrap chapter">
+<p class="mono mint">Proses kreatif &nbsp;/&nbsp; Manusia + AI</p>
+<div class="studio"><div><h2>Di balik<em>satu adegan.</em></h2>
+<p class="lead">Di BedahDalam 3D, saya menentukan arah cerita dan memutuskan kapan sebuah episode siap tayang.</p>
+<div class="js flow" role="group" aria-label="Alur kolaborasi BedahDalam">
+<svg viewBox="0 0 420 300" preserveAspectRatio="none" aria-hidden="true">
+<defs><marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="currentColor"/></marker></defs>
+<g id="routes" fill="none" stroke="currentColor" stroke-width="2" marker-end="url(#tip)">
+<path d="M210 58V80Q210 91 197 91H92V112"/>
+<path d="M180 144H239"/>
+<path d="M328 174V233"/>
+<path d="M240 265H181"/>
+<path d="M91 233V217Q91 205 107 205H210V67"/>
+</g></svg>
+<button data-step="0">Zidan<small>Arah &amp; keputusan</small></button>
+<button data-step="1">Muse<small>Koordinasi</small></button>
+<button data-step="2">Antigravity<small>Produksi</small></button>
+<button data-step="3">BedahDalam Engine<small>Alat produksi</small></button>
+<button data-step="4">ChatGPT<small>Evaluasi</small></button>
+</div>
+<div class="js tour"><button id="stepBack" aria-label="Kembali ke tahap sebelumnya">Kembali</button><output id="stageNote"></output><button id="stepNext" aria-label="Lanjut ke tahap berikutnya">Lanjut</button></div>
+</div><div class="roles">
+<details open><summary><small>01</small>Zidan</summary><p>Saya memilih topik, menetapkan standar kualitas, menilai revisi, dan mengambil keputusan akhir sebelum mengunggah video.</p></details>
+<details><summary><small>02</small>Muse</summary><p>Muse membantu mengoordinasikan riset, naskah, dan arahan visual. Saya meninjau rencana itu sebelum produksi.</p></details>
+<details><summary><small>03</small>Antigravity</summary><p>Antigravity menangani sisi teknis produksi, dari pembuatan model dan animasi 3D sampai render dan perbaikan visual.</p></details>
+<details><summary><small>04</small>BedahDalam Engine</summary><p>Perangkat produksi yang dapat dipakai ulang membantu menyatukan adegan 3D, narasi, dan teks dalam satu alur pembuatan video.</p></details>
+<details><summary><small>05</small>ChatGPT</summary><p>ChatGPT membantu saya menilai naskah dan hasil video secara independen, termasuk kejelasan visual, keterbacaan teks, dan sinkronisasi narasi.</p></details>
+</div></div></section>
+<section class="paper" id="profil"><div class="wrap chapter">
+<p class="mono">Profil &nbsp;/&nbsp; Tegal, Jawa Tengah</p>
+<div class="bio"><div><h2>Zidan Bagus<em>Setiawan</em></h2>
+<p class="lead">Saya bekerja sebagai staf Finance &amp; Operasional di PT. Bayungraya Lalan Agency, perusahaan agensi kapal yang berbasis di Palembang.</p></div>
+<div class="skills">
+<h3>Keuangan</h3><p>Saya memeriksa tagihan, menyiapkan pembayaran, dan mencocokkan catatan transaksi untuk laporan keuangan operasional.</p>
+<h3>Operasional agensi kapal</h3><p>Saya menata bukti pembayaran dan dokumen pendukung agar setiap pengeluaran bisa ditelusuri kembali.</p>
+<h3>Otomasi data</h3><p>Saya menggunakan Excel dan Python untuk mengolah data, memeriksa konsistensi catatan, dan menyederhanakan pekerjaan berulang.</p>
+</div></div></div></section>
+</main>
+<footer id="kontak"><div class="wrap chapter"><p class="mono mint">Kontak &nbsp;/&nbsp; Kanal resmi</p><h2>Temukan <em>karya saya.</em></h2>
+<div><b>BedahDalam 3D</b><a href="https://www.youtube.com/@bedahdalam3d">YouTube <span class="arrow" aria-hidden="true"></span></a><a href="https://www.facebook.com/bedahdalam3d">Facebook <span class="arrow" aria-hidden="true"></span></a></div>
+<div><b>Drawn Wrong</b><a href="https://www.youtube.com/@drawnwrongdaily">YouTube <span class="arrow" aria-hidden="true"></span></a><a href="https://www.facebook.com/drawnwrong">Facebook <span class="arrow" aria-hidden="true"></span></a></div>
+<a class="under" href="#atas">Kembali ke atas ↑</a><button class="js" id="restore">Buka pemandu</button></div></footer>
+<button class="js guide" aria-label="Buka pemandu" aria-haspopup="dialog"><span class="face" aria-hidden="true"><i></i><i></i><b></b></span></button>
+<dialog id="panel" aria-labelledby="dialogTitle"><div class="headrow"><span class="mono mint" id="dialogTitle">Pemandu</span><button class="dismiss">Tutup ×</button></div><div id="inside"></div></dialog>
+</body></html>
